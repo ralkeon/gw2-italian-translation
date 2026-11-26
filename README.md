@@ -61,34 +61,34 @@ Non servono chiavi né account.
    **Italian Translation** (se non lo sono già).
 
 Al primo avvio l'addon installa da solo il suo modulo in Text Translator e lo sceglie come modulo
-attivo. Dopo qualche secondo, il tempo di collegarsi al server, i testi compaiono in italiano.
+attivo. Dopo qualche secondo i testi compaiono in italiano.
 
 Se i testi restano in inglese:
-- guarda in fondo alle opzioni di **Italian Translation** in Nexus: **Text Translator** e
-  **Server** devono essere verdi; se una delle due righe non lo è, lì trovi il motivo;
 - riavvia il gioco una volta (o scegli **Italian Translation** tra i moduli di Text Translator);
 - nelle opzioni di Text Translator controlla che **Show Translated Text** sia attivo e
   **Pause Refreshes** spento: con i refresh in pausa le nuove traduzioni si applicano solo con un
   refresh manuale. Spegnendo Show Translated Text (anche con il tasto assegnato in Nexus) il gioco
-  torna in inglese, ma l'addon continua a ricevere le traduzioni in background.
-
-## Come funziona
-
-L'addon si collega al server del progetto, dove vengono tradotti i testi del gioco, e ti porta le
-traduzioni dei testi che incontri. Un testo non ancora tradotto resta in inglese finché la sua
-traduzione non arriva; quando arriva compare da sola, senza riavviare.
+  torna in inglese, ma l'addon continua a ricevere le traduzioni in background;
+- potrebbe esserci un problema temporaneo nel servizio.
 
 ## Traduzione completa o ibrida
 
 Si sceglie in Nexus → opzioni di **Italian Translation**:
-- **Traduzione completa** (la scelta di partenza): anche i nomi di abilità, tratti,
-  specializzazioni, luoghi, fazioni, boon e condition sono in italiano (Berserker Fantasma, Arco
-  del Leone, Forza, Legione delle Ceneri), con le traduzioni ufficiali di Guild Wars 1 dove
-  esistono. Si completa giorno dopo giorno: i testi non ancora pronti si vedono come nell'ibrida;
-- **Traduzione ibrida**: quei nomi restano in inglese, come li dicono di solito i giocatori
-  italiani e come li trovi nelle guide e sulla wiki.
+- **Traduzione completa** (predefinita): sono in italiano anche i nomi di abilità, tratti,
+  specializzazioni, luoghi, fazioni, boon e condition (Berserker Fantasma, Arco del Leone, Forza,
+  Legione delle Ceneri), con le traduzioni ufficiali di Guild Wars 1 dove esistono. La traduzione
+  si completa giorno dopo giorno: nel frattempo i testi non ancora pronti compaiono come
+  nella traduzione ibrida;
+- **Traduzione ibrida**: questi nomi restano in inglese, come li usa la maggior parte dei
+  giocatori italiani e come compaiono nelle guide e sulla wiki.
 
-Il cambio vale subito, senza riavviare.
+**Nota:** l'obiettivo principale di questo addon è la traduzione completa, ed è lì che va quasi tutta la
+cura. La traduzione ibrida è seguita con meno attenzione e può contenere più errori. Se preferisci
+l'ibrida, ti consiglio [Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator)
+di Nike: nasce proprio per la traduzione ibrida e viene rivista a mano di continuo, quindi la sua
+qualità dovrebbe essere migliore della nostra.
+
+La scelta ha effetto subito, senza riavviare il gioco.
 
 ## Stato del progetto
 
@@ -98,6 +98,12 @@ risposta o di una nuova versione: grazie per la pazienza!
 
 Se l'addon ti piace e vuoi darmi una mano a tenerlo in piedi, puoi offrirmi un caffè su
 [Ko-fi](https://ko-fi.com/P6V52AYPG7).
+
+## Ringraziamenti
+
+Un grazie di cuore a Nike e a tutta la community di
+[Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator) per il lavoro svolto
+e per il loro contributo: senza il loro aiuto questo progetto non sarebbe stato possibile.
 
 ## Licenza
 
