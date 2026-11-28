@@ -7139,7 +7139,7 @@ note = "term upgrade"
 [[name]]
 en = "Relic of the Firebrand"
 kind = "item"
-it = "Reliquia del Portatore del Fuoco"
+it = "Reliquia del Portatore della Fiamma"
 status = "approved"
 note = "term upgrade"
 
@@ -19343,7 +19343,7 @@ note = "term specialization"
 [[name]]
 en = "Firebrand"
 kind = "specialization"
-it = "Portatore del Fuoco"
+it = "Portatore della Fiamma"
 status = "approved"
 note = "term specialization"
 
@@ -27307,7 +27307,7 @@ note = "term upgrade"
 [[name]]
 en = "Rune of the Firebrand"
 kind = "upgrade"
-it = "Runa del Portatore del Fuoco"
+it = "Runa del Portatore della Fiamma"
 status = "approved"
 note = "term upgrade"
 
@@ -27720,7 +27720,7 @@ note = "from Rune of the Fire"
 [[name]]
 en = "Superior Rune of the Firebrand"
 kind = "upgrade"
-it = "Runa Superiore del Portatore del Fuoco"
+it = "Runa Superiore del Portatore della Fiamma"
 status = "approved"
 note = "from Rune of the Firebrand"
 

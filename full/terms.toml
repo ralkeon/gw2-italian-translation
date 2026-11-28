@@ -1203,10 +1203,10 @@ context = "Warrior elite specialization: specialization panel, LFG and squad rol
 [[term]]
 en = "Firebrand"
 kind = "specialization"
-it = "Portatore del Fuoco"
+it = "Portatore della Fiamma"
 gender = "m"
 status = "approved"
-note = "user's idea (one who carries the fire); like Portatore dell'Anello; firebrand is the burning brand; rejected Incendiario, Brandifuoco (sounds like a weapon)"
+note = "user's pick 2026-11-28 (was Portatore del Fuoco): one who carries the flame, the burning brand, figurative fervour ('la fiamma della fede'); like Portatore dell'Anello; rejected Incendiario, Brandifuoco (sounds like a weapon); de Aufwiegler, fr Incendiaire, es Abrasador"
 context = "Guardian elite specialization: specialization panel, LFG and squad roles, its description, achievements and collections"
 
 [[term]]
@@ -1225,7 +1225,7 @@ it = "Illuminato"
 gender = "m"
 status = "approved"
 rejected = ["Radioso"]
-note = "user's pick: the guardians who wield the brazier of radiant flame ('The light binds us!'); not Luminare (= expert), not Portatore della Luce (next to Portatore del Fuoco, and it means Lucifer)"
+note = "user's pick: the guardians who wield the brazier of radiant flame ('The light binds us!'); not Luminare (= expert), not Portatore della Luce (next to Portatore della Fiamma, and it means Lucifer)"
 context = "Guardian elite specialization: specialization panel, LFG and squad roles, its description, achievements and collections"
 
 [[term]]
@@ -3929,11 +3929,11 @@ context = "Rune name. Grade words follow the noun: 'Superior/Major/Minor Rune of
 [[term]]
 en = "Rune of the Firebrand"
 kind = "upgrade"
-it = "Runa del Portatore del Fuoco"
+it = "Runa del Portatore della Fiamma"
 gender = "f"
 status = "approved"
 note = "specialization name"
-context = "Rune name. Grade words follow the noun: 'Superior/Major/Minor Rune of X' = 'Runa Superiore/Maggiore/Minore del Portatore del Fuoco', legendary = 'Runa Leggendaria del Portatore del Fuoco'. Recipes, gifts and descriptions use the same name"
+context = "Rune name. Grade words follow the noun: 'Superior/Major/Minor Rune of X' = 'Runa Superiore/Maggiore/Minore del Portatore della Fiamma', legendary = 'Runa Leggendaria del Portatore della Fiamma'. Recipes, gifts and descriptions use the same name"
 
 [[term]]
 en = "Rune of Fireworks"
@@ -5828,11 +5828,11 @@ context = "Relic name: 'Legendary Relic of X' = 'Reliquia Leggendaria del Fuoco'
 [[term]]
 en = "Relic of the Firebrand"
 kind = "upgrade"
-it = "Reliquia del Portatore del Fuoco"
+it = "Reliquia del Portatore della Fiamma"
 gender = "f"
 status = "approved"
 note = "same as the rune of the same name"
-context = "Relic name: 'Legendary Relic of X' = 'Reliquia Leggendaria del Portatore del Fuoco'. Recipes, achievements and descriptions use the same name"
+context = "Relic name: 'Legendary Relic of X' = 'Reliquia Leggendaria del Portatore della Fiamma'. Recipes, achievements and descriptions use the same name"
 
 [[term]]
 en = "Relic of Fireworks"
