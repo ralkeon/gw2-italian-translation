@@ -6616,6 +6616,16 @@ note = "proper name, stays as in English; plural invariable ('i Kodan', 'gli Kod
 context = "race or creature name: 'the charr' = 'i charr', 'a charr warrior' = 'un guerriero charr'; lowercase in a sentence where the English is lowercase"
 
 [[term]]
+en = "Flamebearer"
+kind = "mastery"
+it = "Portafiamma"
+gender = "m"
+status = "approved"
+rejected = ["Portatore della Fiamma"]
+note = "user's pick 2026-11-28: the kodan fire masters of the Koda's Flame mastery (Bjora Marches); invariable ('i portafiamma kodan'); not Portatore della Fiamma, which is the guardian's Firebrand"
+context = "kodan role: 'Speak to the kodan flamebearer.' = 'Parla con il portafiamma kodan.', 'Flamebearer-in-Training' = 'Portafiamma Apprendista'; lowercase in a sentence where the English is lowercase. Not the Flame Carrier torch"
+
+[[term]]
 en = "Largos"
 kind = "race"
 it = "Largos"
