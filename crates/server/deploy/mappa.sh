@@ -1,12 +1,12 @@
 #!/bin/sh
-# The Local Translator module's map (its private dev repository, release "mappa", map_it.db.zip),
+# The Local Translator module's map (its private map repository, release "mappa", map_it.db.zip),
 # downloaded for the IDs and the English of the texts we do not have yet (bulk.rs reads it). Needs
 # gh-mappa.token: a GitHub token that can read that repository (chmod 600). Kept in mappa/, which
 # Apache does not serve. On a failure the last map stays and bulk works on it.
 cd "$HOME/gw2it-sync" || exit 1
 [ -s gh-mappa.token ] || { echo "$(date): mappa: no gh-mappa.token" >> mappa.log; exit 0; }
 mkdir -p mappa
-API=https://api.github.com/repos/NikeGipple/gw2-nexus-local-translator-dev
+API=https://api.github.com/repos/NikeGipple/gw2-nexus-local-translator-map
 # The token goes in on stdin, never on the command line.
 auth() { printf 'Authorization: Bearer %s\n' "$(cat gh-mappa.token)"; }
 asset=$(auth | curl -sf -H @- "$API/releases/tags/mappa" |
