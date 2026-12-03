@@ -203,8 +203,11 @@ struct Todo {
 /// hybrid has some, and new ones only when the English has some (how many is the Italian's business:
 /// "Skin[s]" is "Skin" in the hybrid, invariable, but "Aspetto[pl:\"Aspetti\"]" here; "Città" needs
 /// none); every `[pl:"` closed; none of the English words left (the ones the hybrid keeps in English in
-/// both variants are no swap).
-pub fn usable(en: &str, hybrid: &str, answer: &str, swap: &[(String, String, String)]) -> bool {
+/// both variants are no swap), but those the answer's `keep` names: the swap is wrong for that text (a
+/// personal name "Rage Steeltongue", the golem model "Mark I", the game's title "Guild Wars"), or the
+/// Italian word is spelled like the English one (the plural "Rune" of "Runa"). Owner 2026-12-03: 692
+/// rows had been skipped for good instead.
+pub fn usable(en: &str, hybrid: &str, answer: &str, swap: &[(String, String, String)], keep: &[String]) -> bool {
     let plural = |s: &str| s.contains("[s]") || s.contains("[pl:");
     let closed = answer.split("[pl:").skip(1).all(|rest| rest.starts_with('"') && rest[1..].contains("\"]"));
     !answer.trim().is_empty()
@@ -212,7 +215,7 @@ pub fn usable(en: &str, hybrid: &str, answer: &str, swap: &[(String, String, Str
         && closed
         && (!plural(hybrid) || plural(answer))
         && (!plural(answer) || plural(en) || plural(hybrid))
-        && swap.iter().all(|(en, it, _)| !kept(answer, en) || kept(it, en))
+        && swap.iter().all(|(en, it, _)| !kept(answer, en) || kept(it, en) || keep.iter().any(|k| k == en))
 }
 
 /// What changed in `full` after `since`, oldest first, at most `max`: ([id, hash, it, seq]..., the last seq,
@@ -270,12 +273,13 @@ pub fn run(con: &Connection, names: &str, terms: &str, options: &Options) -> Res
     };
     report.rows = rows.len();
     // The agent's answers: also for rows already made (a fix of its own sent a round later).
-    let mut answers: HashMap<(i64, String), String> = HashMap::new();
+    let mut answers: HashMap<(i64, String), (String, Vec<String>)> = HashMap::new();
     if let Some(ByHand::Answers(file)) = &options.by_hand {
         for line in std::fs::read_to_string(file).map_err(|e| format!("{file}: {e}"))?.lines().filter(|l| !l.trim().is_empty()) {
             let v: Value = serde_json::from_str(line).map_err(|e| format!("{file}: {e}: {line}"))?;
             if let (Some(id), Some(hash), Some(answer)) = (v["id"].as_i64(), v["hash"].as_str(), v["answer"].as_str()) {
-                answers.insert((id, hash.to_owned()), answer.to_owned());
+                let keep = v["keep"].as_array().into_iter().flatten().filter_map(|k| k.as_str().map(str::to_owned)).collect();
+                answers.insert((id, hash.to_owned()), (answer.to_owned(), keep));
             }
         }
     }
@@ -385,8 +389,8 @@ pub fn run(con: &Connection, names: &str, terms: &str, options: &Options) -> Res
         Some(ByHand::Answers(_)) => {
             let mut rows = Vec::new();
             for t in &todo {
-                let Some(answer) = answers.get(&(t.id, t.hash.clone())) else { continue };
-                if usable(&t.en, &t.it, answer, &t.swap) {
+                let Some((answer, keep)) = answers.get(&(t.id, t.hash.clone())) else { continue };
+                if usable(&t.en, &t.it, answer, &t.swap, keep) {
                     rows.push((t.id, t.hash.clone(), answer.clone(), digest(&t.it)));
                 } else {
                     report.refused += 1;
@@ -421,10 +425,23 @@ mod tests {
         let swap = vec![("Might".to_owned(), "Forza".to_owned(), "boon".to_owned())];
         let en = "Grant %str1% might to all[y|ies].";
         let hybrid = "Conferisci %str1% Might agli alleati[s].";
-        assert!(usable(en, hybrid, "Conferisci %str1% Forza agli alleati[s].", &swap));
-        assert!(!usable(en, hybrid, "Conferisci Forza agli alleati[s].", &swap));
-        assert!(!usable(en, hybrid, "Conferisci %str1% Might agli alleati[s].", &swap));
-        assert!(!usable(en, hybrid, "Conferisci %str1% Forza agli alleati.", &swap));
+        assert!(usable(en, hybrid, "Conferisci %str1% Forza agli alleati[s].", &swap, &[]));
+        assert!(!usable(en, hybrid, "Conferisci Forza agli alleati[s].", &swap, &[]));
+        assert!(!usable(en, hybrid, "Conferisci %str1% Might agli alleati[s].", &swap, &[]));
+        assert!(!usable(en, hybrid, "Conferisci %str1% Forza agli alleati.", &swap, &[]));
+    }
+
+    #[test]
+    fn keep_lets_a_wrong_swap_word_stay() {
+        let swap = vec![("Mark".to_owned(), "Marchio".to_owned(), "skill_type".to_owned())];
+        let (en, hybrid) = ("Defeat the Mark I golem.", "Sconfiggi il golem Mark I.");
+        assert!(!usable(en, hybrid, hybrid, &swap, &[]));
+        assert!(usable(en, hybrid, hybrid, &swap, &["Mark".to_owned()]));
+        let swap = vec![("Rune".to_owned(), "Runa".to_owned(), "upgrade".to_owned())];
+        let (en, hybrid) = ("Superior Rune[s] of Divinity", "Superior Rune[pl:\"Runes\"] of Divinity");
+        let answer = "Runa[pl:\"Rune\"] Superiore della Divinità";
+        assert!(!usable(en, hybrid, answer, &swap, &[]));
+        assert!(usable(en, hybrid, answer, &swap, &["Rune".to_owned()]));
     }
 
     #[test]
@@ -433,17 +450,17 @@ mod tests {
         let en = "Kaiser Snake Shield Skin[s]";
         // "Skin" is invariable in the hybrid, "Aspetto" is not: the full variant adds its own mark.
         let hybrid = "Skin per Scudo del Serpente Kaiser";
-        assert!(usable(en, hybrid, "Aspetto[pl:\"Aspetti\"] per Scudo del Serpente Kaiser", &swap));
+        assert!(usable(en, hybrid, "Aspetto[pl:\"Aspetti\"] per Scudo del Serpente Kaiser", &swap, &[]));
         // An invariable Italian word needs none.
-        assert!(usable("City[s] of Light", "City of Light", "Città della Luce", &[]));
+        assert!(usable("City[s] of Light", "City of Light", "Città della Luce", &[], &[]));
         // Noun and adjective: two marks for one English mark.
-        assert!(usable("Large Bone[s]", "Osso grande", "Osso[pl:\"Ossa\"] grande[pl:\"grandi\"]", &[]));
+        assert!(usable("Large Bone[s]", "Osso grande", "Osso[pl:\"Ossa\"] grande[pl:\"grandi\"]", &[], &[]));
         // A mark of the hybrid is not dropped.
-        assert!(!usable("Large Bone[s]", "Osso[pl:\"Ossa\"] grande", "Osso grande", &[]));
+        assert!(!usable("Large Bone[s]", "Osso[pl:\"Ossa\"] grande", "Osso grande", &[], &[]));
         // No plural in the English: no mark.
-        assert!(!usable("Kaiser Snake Shield Skin", "Skin per Scudo", "Aspetto[pl:\"Aspetti\"] per Scudo", &swap));
+        assert!(!usable("Kaiser Snake Shield Skin", "Skin per Scudo", "Aspetto[pl:\"Aspetti\"] per Scudo", &swap, &[]));
         // A mark left open.
-        assert!(!usable(en, hybrid, "Aspetto[pl:\"Aspetti per Scudo del Serpente Kaiser", &swap));
+        assert!(!usable(en, hybrid, "Aspetto[pl:\"Aspetti per Scudo del Serpente Kaiser", &swap, &[]));
     }
 
     #[test]
