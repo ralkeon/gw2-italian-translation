@@ -321,8 +321,12 @@ fn received_full(con: &mut Connection, rows: &[RemoteFull]) -> rusqlite::Result<
             "SELECT en FROM strings WHERE id = ?1 AND hash = ?2 UNION ALL SELECT en FROM cloud_strings WHERE id = ?1 AND hash = ?2 LIMIT 1",
         )?;
         let mut put = tx.prepare_cached("INSERT OR REPLACE INTO full (id, hash, it, at) VALUES (?1, ?2, ?3, ?4)")?;
-        // `at` grows with every row: the store picks up what is newer than what it has seen.
-        let mut at = now_ms();
+        // `at` grows with every row: the store picks up what is newer than what it has seen. It goes
+        // on after the last one written, not from the clock: a round of 20,000 rows ends 20 s ahead,
+        // and the next round started from the clock fell below it, so the store never saw it and Text
+        // Translator kept the hybrid text (5,654 rows, 2026-12-04).
+        let last: i64 = tx.query_row("SELECT coalesce(max(at), 0) FROM full", [], |r| r.get(0))?;
+        let mut at = now_ms().max(last + 1);
         for RemoteFull(id, hash, it, _) in rows {
             let Ok(hash) = u64::from_str_radix(hash, 16) else {
                 continue;
@@ -459,6 +463,17 @@ mod tests {
             .collect::<rusqlite::Result<_>>()
             .unwrap();
         assert_eq!(got, vec![(1, 16, "Conferisci %str1% Forza.".into()), (1, 17, String::new()), (2, 32, "Il Re Folle".into())]);
+    }
+
+    #[test]
+    fn a_later_round_of_all_italian_rows_comes_after_the_earlier_one() {
+        let mut con = Connection::open_in_memory().unwrap();
+        con.execute_batch(crate::store::SCHEMA).unwrap();
+        // The first round ran far ahead of the clock (one ms per row).
+        con.execute("INSERT INTO full (id, hash, it, at) VALUES (1, 16, 'Uno', ?1)", [now_ms() + 60_000]).unwrap();
+        received_full(&mut con, &[RemoteFull(2, "20".into(), "Due".into(), 2), RemoteFull(3, "30".into(), "Tre".into(), 3)]).unwrap();
+        let ats: Vec<i64> = con.prepare("SELECT at FROM full ORDER BY id").unwrap().query_map([], |r| r.get(0)).unwrap().map(Result::unwrap).collect();
+        assert!(ats[1] > ats[0] && ats[2] > ats[1], "{ats:?}");
     }
 
     fn db() -> Connection {
