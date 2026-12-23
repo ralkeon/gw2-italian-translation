@@ -936,7 +936,7 @@ status = "proposed"
 [[name]]
 en = "Chantry of Secrets"
 kind = "imported"
-it = "Cappella dei Segreti"
+it = "Sacrario dei Segreti"
 status = "proposed"
 
 [[name]]
@@ -1843,7 +1843,7 @@ note = "term place"
 [[name]]
 en = "Ettin's Back"
 kind = "imported"
-it = "Schiena dell'Ettin"
+it = "Recesso degli Ettin"
 status = "proposed"
 
 [[name]]
@@ -2408,7 +2408,7 @@ status = "proposed"
 [[name]]
 en = "Hall of Monuments"
 kind = "imported"
-it = "Sala dei Monumenti"
+it = "Galleria dei Ricordi"
 status = "proposed"
 
 [[name]]
@@ -2572,7 +2572,7 @@ status = "proposed"
 [[name]]
 en = "Icy Ground"
 kind = "imported"
-it = "Terreno Ghiacciato"
+it = "Suolo Ghiacciato"
 status = "proposed"
 
 [[name]]
@@ -2659,7 +2659,7 @@ status = "proposed"
 [[name]]
 en = "Invoke Lightning"
 kind = "imported"
-it = "Invoca il Fulmine"
+it = "Invoca Fulmine"
 status = "proposed"
 
 [[name]]
@@ -3366,7 +3366,7 @@ status = "proposed"
 [[name]]
 en = "Magnetic Surge"
 kind = "imported"
-it = "Ondata Magnetica"
+it = "Flusso Magnetico"
 status = "proposed"
 
 [[name]]
@@ -3976,7 +3976,7 @@ status = "proposed"
 [[name]]
 en = "Purge Conditions"
 kind = "imported"
-it = "Epura Condizioni"
+it = "Purifica Condizioni"
 status = "proposed"
 
 [[name]]
@@ -5471,7 +5471,7 @@ note = "term stat_prefix"
 [[name]]
 en = "Vampiric Bite"
 kind = "imported"
-it = "Morso Vampirico"
+it = "Morso del Vampiro"
 status = "proposed"
 
 [[name]]
@@ -8133,7 +8133,7 @@ status = "proposed"
 [[name]]
 en = "Armor of Earth"
 kind = "skill"
-it = "Armatura di Terra"
+it = "Armatura della Terra"
 status = "proposed"
 
 [[name]]
@@ -8169,7 +8169,7 @@ status = "proposed"
 [[name]]
 en = "Aura Slicer"
 kind = "skill"
-it = "Fendiaura"
+it = "Affetta Aura"
 status = "proposed"
 
 [[name]]
@@ -8181,7 +8181,7 @@ status = "proposed"
 [[name]]
 en = "Avatar of Melandru"
 kind = "skill"
-it = "Avatar di Melandru"
+it = "Apparizione di Melandru"
 status = "proposed"
 
 [[name]]
@@ -8199,7 +8199,7 @@ status = "proposed"
 [[name]]
 en = "Backbreaker"
 kind = "skill"
-it = "Rompivertebre"
+it = "Spezza-schiena"
 status = "proposed"
 
 [[name]]
@@ -8211,7 +8211,7 @@ status = "proposed"
 [[name]]
 en = "Balanced Stance"
 kind = "skill"
-it = "Posizione Equilibrata"
+it = "Posizione Bilanciata"
 status = "proposed"
 
 [[name]]
@@ -8259,7 +8259,7 @@ status = "proposed"
 [[name]]
 en = "Banish Enchantment"
 kind = "skill"
-it = "Esilia Incantesimo"
+it = "Bandisci Incantesimo"
 status = "proposed"
 
 [[name]]
@@ -8295,7 +8295,7 @@ status = "proposed"
 [[name]]
 en = "Barbed Spear"
 kind = "skill"
-it = "Lancia Uncinata"
+it = "Lancia Appuntita"
 status = "proposed"
 
 [[name]]
@@ -8385,7 +8385,7 @@ status = "proposed"
 [[name]]
 en = "Beguiling Haze"
 kind = "skill"
-it = "Foschia Ammaliante"
+it = "Foschia Accattivante"
 status = "proposed"
 
 [[name]]
@@ -8577,7 +8577,7 @@ status = "proposed"
 [[name]]
 en = "Blood Is Power"
 kind = "skill"
-it = "Il Sangue è Potere"
+it = "Sangue è Potere"
 status = "proposed"
 
 [[name]]
@@ -8781,7 +8781,7 @@ status = "proposed"
 [[name]]
 en = "Brutal Strike"
 kind = "skill"
-it = "Colpo Brutale"
+it = "Attacco Brutale"
 status = "proposed"
 
 [[name]]
@@ -8841,7 +8841,7 @@ status = "proposed"
 [[name]]
 en = "Burning Speed"
 kind = "skill"
-it = "Velocità Ardente"
+it = "Velocità Bruciante"
 status = "proposed"
 
 [[name]]
@@ -9082,7 +9082,7 @@ status = "proposed"
 [[name]]
 en = "Churning Earth"
 kind = "skill"
-it = "Terra Ribollente"
+it = "Terra in Fermento"
 status = "proposed"
 
 [[name]]
@@ -9184,7 +9184,7 @@ status = "proposed"
 [[name]]
 en = "Concussion Shot"
 kind = "skill"
-it = "Tiro Commotivo"
+it = "Tiro Stordente"
 status = "proposed"
 
 [[name]]
@@ -9208,7 +9208,7 @@ status = "proposed"
 [[name]]
 en = "Confusing Images"
 kind = "skill"
-it = "Immagini Confondenti"
+it = "Immagini Svianti"
 status = "proposed"
 
 [[name]]
@@ -9419,7 +9419,7 @@ status = "proposed"
 [[name]]
 en = "Crippling Anguish"
 kind = "skill"
-it = "Angoscia Azzoppante"
+it = "Angoscia Paralizzante"
 status = "proposed"
 
 [[name]]
@@ -9467,7 +9467,7 @@ status = "proposed"
 [[name]]
 en = "Crushing Blow"
 kind = "skill"
-it = "Colpo Schiacciante"
+it = "Schiacciata"
 status = "proposed"
 
 [[name]]
@@ -9479,7 +9479,7 @@ status = "proposed"
 [[name]]
 en = "Crystal Hibernation"
 kind = "skill"
-it = "Ibernazione di Cristallo"
+it = "Ibernazione Cristallina"
 status = "proposed"
 
 [[name]]
@@ -9786,7 +9786,7 @@ status = "proposed"
 [[name]]
 en = "Deep Freeze"
 kind = "skill"
-it = "Congelamento Profondo"
+it = "Profondo Congelamento"
 status = "proposed"
 
 [[name]]
@@ -9816,13 +9816,13 @@ status = "proposed"
 [[name]]
 en = "Deft Strike"
 kind = "skill"
-it = "Colpo Abile"
+it = "Colpo Svelto"
 status = "proposed"
 
 [[name]]
 en = "Defy Pain"
 kind = "skill"
-it = "Sfida il Dolore"
+it = "Sfida al Dolore"
 status = "proposed"
 
 [[name]]
@@ -10080,13 +10080,13 @@ status = "proposed"
 [[name]]
 en = "Disrupting Stab"
 kind = "skill"
-it = "Pugnalata di Disturbo"
+it = "Pugnalata Dirompente"
 status = "proposed"
 
 [[name]]
 en = "Disrupting Throw"
 kind = "skill"
-it = "Lancio di Disturbo"
+it = "Lancio Dirompente"
 status = "proposed"
 
 [[name]]
@@ -10284,7 +10284,7 @@ status = "proposed"
 [[name]]
 en = "Dual Shot"
 kind = "skill"
-it = "Tiro Doppio"
+it = "Doppio Tiro"
 status = "proposed"
 
 [[name]]
@@ -10662,7 +10662,7 @@ status = "proposed"
 [[name]]
 en = "Endure Pain"
 kind = "skill"
-it = "Sopporta il Dolore"
+it = "Sopporta Dolore"
 status = "proposed"
 
 [[name]]
@@ -10722,7 +10722,7 @@ status = "proposed"
 [[name]]
 en = "Enfeebling Blood"
 kind = "skill"
-it = "Sangue Indebolente"
+it = "Indebolimento del Sangue"
 status = "proposed"
 
 [[name]]
@@ -10740,7 +10740,7 @@ status = "proposed"
 [[name]]
 en = "Entangling Asp"
 kind = "skill"
-it = "Aspide Avviluppante"
+it = "Aspide Attanagliante"
 status = "proposed"
 
 [[name]]
@@ -10914,7 +10914,7 @@ status = "proposed"
 [[name]]
 en = "Ether Renewal"
 kind = "skill"
-it = "Rinnovamento d'Etere"
+it = "Rinnovamento dell'Etere"
 status = "proposed"
 
 [[name]]
@@ -10992,7 +10992,7 @@ status = "proposed"
 [[name]]
 en = "Exploding Spores"
 kind = "skill"
-it = "Spore Esplosive"
+it = "Spore Esplose"
 status = "proposed"
 
 [[name]]
@@ -11076,7 +11076,7 @@ status = "proposed"
 [[name]]
 en = "Falling Spider"
 kind = "skill"
-it = "Ragno Cadente"
+it = "Ragno in Caduta"
 status = "proposed"
 
 [[name]]
@@ -11113,7 +11113,7 @@ status = "proposed"
 [[name]]
 en = "Featherfoot Grace"
 kind = "skill"
-it = "Grazia del Piè di Piuma"
+it = "Grazia del Piedelieve"
 status = "proposed"
 
 [[name]]
@@ -11125,7 +11125,7 @@ status = "proposed"
 [[name]]
 en = "Feeding Frenzy"
 kind = "skill"
-it = "Frenesia Famelica"
+it = "Alimentazione Frenetica"
 status = "proposed"
 
 [[name]]
@@ -11155,7 +11155,7 @@ status = "proposed"
 [[name]]
 en = "Fierce Blow"
 kind = "skill"
-it = "Colpo Fiero"
+it = "Colpo Feroce"
 status = "proposed"
 
 [[name]]
@@ -11293,7 +11293,7 @@ status = "proposed"
 [[name]]
 en = "Flame Burst"
 kind = "skill"
-it = "Scoppio di Fiamme"
+it = "Fuoriuscita di Fiamme"
 status = "proposed"
 
 [[name]]
@@ -11443,7 +11443,7 @@ status = "proposed"
 [[name]]
 en = "Fleeting Stability"
 kind = "skill"
-it = "Stabilità Fugace"
+it = "Stabilità Effimera"
 status = "proposed"
 
 [[name]]
@@ -11617,7 +11617,7 @@ status = "proposed"
 [[name]]
 en = "Freezing Gust"
 kind = "skill"
-it = "Folata Gelida"
+it = "Folata Congelante"
 status = "proposed"
 
 [[name]]
@@ -11713,7 +11713,7 @@ status = "proposed"
 [[name]]
 en = "Frozen Burst"
 kind = "skill"
-it = "Scoppio Congelato"
+it = "Esplosione di Ghiaccio"
 status = "proposed"
 
 [[name]]
@@ -11911,7 +11911,7 @@ status = "proposed"
 [[name]]
 en = "Glyph of Elemental Power"
 kind = "skill"
-it = "Glifo della Potenza Elementale"
+it = "Glifo del Potere Elementale"
 status = "proposed"
 
 [[name]]
@@ -12002,7 +12002,7 @@ note = "term set"
 [[name]]
 en = "Grasping Earth"
 kind = "skill"
-it = "Terra Ghermitrice"
+it = "Morsa della Terra"
 status = "proposed"
 
 [[name]]
@@ -12122,7 +12122,7 @@ status = "proposed"
 [[name]]
 en = "Hammer Bash"
 kind = "skill"
-it = "Botta di Martello"
+it = "Colpo di Martello"
 status = "proposed"
 
 [[name]]
@@ -12230,7 +12230,7 @@ status = "proposed"
 [[name]]
 en = "Harrier's Toss"
 kind = "skill"
-it = "Lancio dell'Incursore"
+it = "Lancio del Predatore"
 status = "proposed"
 
 [[name]]
@@ -12302,7 +12302,7 @@ status = "proposed"
 [[name]]
 en = "Healing Seed"
 kind = "skill"
-it = "Seme Curativo"
+it = "Seme della Guarigione"
 status = "proposed"
 
 [[name]]
@@ -12704,7 +12704,7 @@ status = "proposed"
 [[name]]
 en = "Impossible Odds"
 kind = "skill"
-it = "Probabilità Impossibili"
+it = "Probabilità Inverosimile"
 status = "proposed"
 
 [[name]]
@@ -13186,7 +13186,7 @@ status = "proposed"
 [[name]]
 en = "Life Transfer"
 kind = "skill"
-it = "Trasferimento Vitale"
+it = "Trasferimento di Vita"
 status = "proposed"
 
 [[name]]
@@ -13234,7 +13234,7 @@ status = "proposed"
 [[name]]
 en = "Lightning Orb"
 kind = "skill"
-it = "Sfera del Fulmine"
+it = "Globo del Fulmine"
 status = "proposed"
 
 [[name]]
@@ -13264,7 +13264,7 @@ status = "proposed"
 [[name]]
 en = "Lightning Surge"
 kind = "skill"
-it = "Ondata di Fulmini"
+it = "Marea di Fulmini"
 status = "proposed"
 
 [[name]]
@@ -13384,7 +13384,7 @@ status = "proposed"
 [[name]]
 en = "Magehunter Strike"
 kind = "skill"
-it = "Colpo del Cacciamaghi"
+it = "Colpo Cacciamaghi"
 status = "proposed"
 
 [[name]]
@@ -13600,7 +13600,7 @@ status = "proposed"
 [[name]]
 en = "Mantra of Resolve"
 kind = "skill"
-it = "Mantra della Determinazione"
+it = "Mantra della Risoluzione"
 status = "proposed"
 
 [[name]]
@@ -13745,7 +13745,7 @@ status = "proposed"
 [[name]]
 en = "Mighty Throw"
 kind = "skill"
-it = "Lancio Possente"
+it = "Lancio Potente"
 status = "proposed"
 
 [[name]]
@@ -13805,7 +13805,7 @@ status = "proposed"
 [[name]]
 en = "Mind Wrack"
 kind = "skill"
-it = "Tormento Mentale"
+it = "Relitto Mentale"
 status = "proposed"
 
 [[name]]
@@ -14033,7 +14033,7 @@ status = "proposed"
 [[name]]
 en = "Natural Healing"
 kind = "skill"
-it = "Guarigione Naturale"
+it = "Cura Naturale"
 status = "proposed"
 
 [[name]]
@@ -14075,7 +14075,7 @@ status = "proposed"
 [[name]]
 en = "Necrotic Traversal"
 kind = "skill"
-it = "Traversata Necrotica"
+it = "Attraversamento Necrotico"
 status = "proposed"
 
 [[name]]
@@ -14129,7 +14129,7 @@ status = "proposed"
 [[name]]
 en = "Nightmare Weapon"
 kind = "skill"
-it = "Arma dell'Incubo"
+it = "Arma Incubo"
 status = "proposed"
 
 [[name]]
@@ -14159,7 +14159,7 @@ status = "proposed"
 [[name]]
 en = "Obsidian Flesh"
 kind = "skill"
-it = "Carne d'Ossidiana"
+it = "Carne di Ossidiana"
 status = "proposed"
 
 [[name]]
@@ -14231,7 +14231,7 @@ status = "proposed"
 [[name]]
 en = "Overbearing Smash"
 kind = "skill"
-it = "Fracasso Prepotente"
+it = "Percossa Prepotente"
 status = "proposed"
 
 [[name]]
@@ -14315,7 +14315,7 @@ status = "proposed"
 [[name]]
 en = "Palm Strike"
 kind = "skill"
-it = "Colpo di Palmo"
+it = "Schiaffo"
 status = "proposed"
 
 [[name]]
@@ -14749,19 +14749,19 @@ status = "proposed"
 [[name]]
 en = "Power Lock"
 kind = "skill"
-it = "Serratura di Potenza"
+it = "Chiusura del Potere"
 status = "proposed"
 
 [[name]]
 en = "Power Return"
 kind = "skill"
-it = "Ritorno di Potenza"
+it = "Ritorno di Potere"
 status = "proposed"
 
 [[name]]
 en = "Power Spike"
 kind = "skill"
-it = "Picco di Potenza"
+it = "Spina del Potere"
 status = "proposed"
 
 [[name]]
@@ -15081,7 +15081,7 @@ status = "proposed"
 [[name]]
 en = "Quickening Zephyr"
 kind = "skill"
-it = "Zefiro Accelerante"
+it = "Zefiro Veloce"
 status = "proposed"
 
 [[name]]
@@ -15117,7 +15117,7 @@ status = "proposed"
 [[name]]
 en = "Radiation Field"
 kind = "skill"
-it = "Campo di Radiazioni"
+it = "Campo Radioattivo"
 status = "proposed"
 
 [[name]]
@@ -15549,7 +15549,7 @@ status = "proposed"
 [[name]]
 en = "Reversal of Fortune"
 kind = "skill"
-it = "Rovescio di Fortuna"
+it = "Rovescio della Fortuna"
 status = "proposed"
 
 [[name]]
@@ -15658,7 +15658,7 @@ status = "proposed"
 [[name]]
 en = "Riposting Shadows"
 kind = "skill"
-it = "Ombre di Risposta"
+it = "Ombre Contrattaccanti"
 status = "proposed"
 
 [[name]]
@@ -15934,7 +15934,7 @@ status = "proposed"
 [[name]]
 en = "Scorpion Wire"
 kind = "skill"
-it = "Filo dello Scorpione"
+it = "Cavo dello scorpione"
 status = "proposed"
 
 [[name]]
@@ -16048,7 +16048,7 @@ status = "proposed"
 [[name]]
 en = "Sever Artery"
 kind = "skill"
-it = "Recidere l'Arteria"
+it = "Arteria Recisa"
 status = "proposed"
 
 [[name]]
@@ -16096,7 +16096,7 @@ status = "proposed"
 [[name]]
 en = "Shadow Meld"
 kind = "skill"
-it = "Fusione d'Ombra"
+it = "Fusione con l'Ombra"
 status = "proposed"
 
 [[name]]
@@ -16108,7 +16108,7 @@ status = "proposed"
 [[name]]
 en = "Shadow Refuge"
 kind = "skill"
-it = "Rifugio d'Ombra"
+it = "Cortina d'Ombra"
 status = "proposed"
 
 [[name]]
@@ -16132,7 +16132,7 @@ status = "proposed"
 [[name]]
 en = "Shadow Strike"
 kind = "skill"
-it = "Colpo d'Ombra"
+it = "Colpo dell'Ombra"
 status = "proposed"
 
 [[name]]
@@ -16241,7 +16241,7 @@ status = "proposed"
 [[name]]
 en = "Shield Bash"
 kind = "skill"
-it = "Botta di Scudo"
+it = "Colpo di Scudo"
 status = "proposed"
 
 [[name]]
@@ -16289,7 +16289,7 @@ status = "proposed"
 [[name]]
 en = "Shielding Hands"
 kind = "skill"
-it = "Mani Schermanti"
+it = "Mani Scudo"
 status = "proposed"
 
 [[name]]
@@ -16619,7 +16619,7 @@ status = "proposed"
 [[name]]
 en = "Skull Crack"
 kind = "skill"
-it = "Spaccacranio"
+it = "Rompi Cranio"
 status = "proposed"
 
 [[name]]
@@ -16673,7 +16673,7 @@ status = "proposed"
 [[name]]
 en = "Smite Condition"
 kind = "skill"
-it = "Castiga Condizione"
+it = "Colpisci Condizione"
 status = "proposed"
 
 [[name]]
@@ -16721,7 +16721,7 @@ status = "proposed"
 [[name]]
 en = "Sneak Attack"
 kind = "skill"
-it = "Attacco di Soppiatto"
+it = "Attacco Subdolo"
 status = "proposed"
 
 [[name]]
@@ -16865,7 +16865,7 @@ status = "proposed"
 [[name]]
 en = "Spear Swipe"
 kind = "skill"
-it = "Sferzata di Lancia"
+it = "Lancia Travolgente"
 status = "proposed"
 
 [[name]]
@@ -16931,7 +16931,7 @@ status = "proposed"
 [[name]]
 en = "Spinal Shivers"
 kind = "skill"
-it = "Brividi lungo la Schiena"
+it = "Spasmo Spinale"
 status = "proposed"
 
 [[name]]
@@ -16967,13 +16967,13 @@ status = "proposed"
 [[name]]
 en = "Splinter Shot"
 kind = "skill"
-it = "Tiro a Schegge"
+it = "Tiro Scheggia"
 status = "proposed"
 
 [[name]]
 en = "Splinter Weapon"
 kind = "skill"
-it = "Arma Scheggiata"
+it = "Arma a Frammentazione"
 status = "proposed"
 
 [[name]]
@@ -17027,7 +17027,7 @@ status = "proposed"
 [[name]]
 en = "Staggering Blow"
 kind = "skill"
-it = "Colpo Barcollante"
+it = "Colpo Travolgente"
 status = "proposed"
 
 [[name]]
@@ -17815,7 +17815,7 @@ status = "proposed"
 [[name]]
 en = "Throw Dirt"
 kind = "skill"
-it = "Scaglia Terriccio"
+it = "Getta Polvere"
 status = "proposed"
 
 [[name]]
@@ -17845,7 +17845,7 @@ status = "proposed"
 [[name]]
 en = "Throw Rock"
 kind = "skill"
-it = "Scaglia la Roccia"
+it = "Lancia Masso"
 status = "proposed"
 
 [[name]]
@@ -18097,7 +18097,7 @@ status = "proposed"
 [[name]]
 en = "Trick Shot"
 kind = "skill"
-it = "Tiro a Effetto"
+it = "Colpo Magico"
 status = "proposed"
 
 [[name]]
@@ -18109,7 +18109,7 @@ status = "proposed"
 [[name]]
 en = "Triple Chop"
 kind = "skill"
-it = "Triplo Fendente"
+it = "Fendente Triplo"
 status = "proposed"
 
 [[name]]
@@ -18127,7 +18127,7 @@ status = "proposed"
 [[name]]
 en = "Troll Unguent"
 kind = "skill"
-it = "Unguento di Troll"
+it = "Unguento dei Troll"
 status = "proposed"
 
 [[name]]
@@ -18169,7 +18169,7 @@ status = "proposed"
 [[name]]
 en = "Twin Moon Sweep"
 kind = "skill"
-it = "Spazzata della Luna Gemella"
+it = "Falciata della Luna Gemella"
 status = "proposed"
 
 [[name]]
@@ -18193,7 +18193,7 @@ status = "proposed"
 [[name]]
 en = "Twisting Fangs"
 kind = "skill"
-it = "Zanne Torcenti"
+it = "Zanne Ritorte"
 status = "proposed"
 
 [[name]]
@@ -18235,7 +18235,7 @@ status = "proposed"
 [[name]]
 en = "Unholy Feast"
 kind = "skill"
-it = "Banchetto Empio"
+it = "Empio Banchetto"
 status = "proposed"
 
 [[name]]
@@ -18325,7 +18325,7 @@ status = "proposed"
 [[name]]
 en = "Unsuspecting Strike"
 kind = "skill"
-it = "Colpo Inaspettato"
+it = "Colpo Fiducioso"
 status = "proposed"
 
 [[name]]
@@ -18397,7 +18397,7 @@ status = "proposed"
 [[name]]
 en = "Vapor Blade"
 kind = "skill"
-it = "Lama di Vapore"
+it = "Lama del Vapore"
 status = "proposed"
 
 [[name]]
@@ -18595,7 +18595,7 @@ status = "proposed"
 [[name]]
 en = "Wail of Doom"
 kind = "skill"
-it = "Lamento della Rovina"
+it = "Lamento del Fato"
 status = "proposed"
 
 [[name]]
@@ -18721,7 +18721,7 @@ status = "proposed"
 [[name]]
 en = "Weapon of Warding"
 kind = "skill"
-it = "Arma della Guardia"
+it = "Arma della Protezione"
 status = "proposed"
 
 [[name]]
@@ -18793,7 +18793,7 @@ status = "proposed"
 [[name]]
 en = "Well of Power"
 kind = "skill"
-it = "Pozzo della Potenza"
+it = "Pozzo del Potere"
 status = "proposed"
 
 [[name]]
@@ -18841,13 +18841,13 @@ status = "proposed"
 [[name]]
 en = "Whirling Axe"
 kind = "skill"
-it = "Ascia Turbinante"
+it = "Ascia Roteante"
 status = "proposed"
 
 [[name]]
 en = "Whirling Defense"
 kind = "skill"
-it = "Difesa Turbinante"
+it = "Vortice Difensivo"
 status = "proposed"
 
 [[name]]
@@ -18889,7 +18889,7 @@ status = "proposed"
 [[name]]
 en = "Whirlwind Attack"
 kind = "skill"
-it = "Attacco a Turbine"
+it = "Attacco Vortice"
 status = "proposed"
 
 [[name]]
@@ -18907,7 +18907,7 @@ status = "proposed"
 [[name]]
 en = "Wild Blow"
 kind = "skill"
-it = "Botta Selvaggia"
+it = "Colpo Selvaggio"
 status = "proposed"
 
 [[name]]
@@ -18973,7 +18973,7 @@ status = "proposed"
 [[name]]
 en = "Windborne Speed"
 kind = "skill"
-it = "Velocità Portata dal Vento"
+it = "Velocità del Vento"
 status = "proposed"
 
 [[name]]
@@ -19033,7 +19033,7 @@ status = "proposed"
 [[name]]
 en = "Wounding Strike"
 kind = "skill"
-it = "Colpo Ferente"
+it = "Colpo Lesionante"
 status = "proposed"
 
 [[name]]
@@ -19913,7 +19913,7 @@ status = "proposed"
 [[name]]
 en = "Attacker's Insight"
 kind = "trait"
-it = "Intuito dell'Aggressore"
+it = "Intuito dell'Attaccante"
 status = "proposed"
 
 [[name]]
@@ -20045,7 +20045,7 @@ status = "proposed"
 [[name]]
 en = "Bitter Chill"
 kind = "trait"
-it = "Gelo Pungente"
+it = "Freddo Pungente"
 status = "proposed"
 
 [[name]]
@@ -20057,7 +20057,7 @@ status = "proposed"
 [[name]]
 en = "Bladeturn Refrain"
 kind = "trait"
-it = "Ritornello delle Lame Rotanti"
+it = "Ritornello Ruotalama"
 status = "proposed"
 
 [[name]]
@@ -20321,7 +20321,7 @@ status = "proposed"
 [[name]]
 en = "Burst of Aggression"
 kind = "trait"
-it = "Scatto d'Aggressività"
+it = "Scarica di Aggressione"
 status = "proposed"
 
 [[name]]
@@ -20459,7 +20459,7 @@ status = "proposed"
 [[name]]
 en = "Chilling Victory"
 kind = "trait"
-it = "Vittoria Gelida"
+it = "Vittoria Gelante"
 status = "proposed"
 
 [[name]]
@@ -20808,7 +20808,7 @@ status = "proposed"
 [[name]]
 en = "Deathly Chill"
 kind = "trait"
-it = "Gelo Mortale"
+it = "Brivido Mortale"
 status = "proposed"
 
 [[name]]
@@ -21492,7 +21492,7 @@ status = "proposed"
 [[name]]
 en = "Expose Defenses"
 kind = "trait"
-it = "Scopri le Difese"
+it = "Esponi Difese"
 status = "proposed"
 
 [[name]]
@@ -22526,7 +22526,7 @@ status = "proposed"
 [[name]]
 en = "Last Stand"
 kind = "trait"
-it = "Ultima Difesa"
+it = "Ultima Resistenza"
 status = "proposed"
 
 [[name]]
@@ -22682,7 +22682,7 @@ status = "proposed"
 [[name]]
 en = "Live Vicariously"
 kind = "trait"
-it = "Vivere per Procura"
+it = "Vita Sostitutiva"
 status = "proposed"
 
 [[name]]
@@ -23066,7 +23066,7 @@ status = "proposed"
 [[name]]
 en = "Mirage Cloak"
 kind = "trait"
-it = "Manto del Miraggio"
+it = "Mantello del Miraggio"
 status = "proposed"
 
 [[name]]
@@ -23444,7 +23444,7 @@ status = "proposed"
 [[name]]
 en = "Plague Sending"
 kind = "trait"
-it = "Invio della Piaga"
+it = "Trasmissione della Peste"
 status = "proposed"
 
 [[name]]
@@ -23474,7 +23474,7 @@ status = "proposed"
 [[name]]
 en = "Power Block"
 kind = "trait"
-it = "Blocco di Potenza"
+it = "Blocco del Potere"
 status = "proposed"
 
 [[name]]
@@ -24303,7 +24303,7 @@ status = "proposed"
 [[name]]
 en = "Shatter Storm"
 kind = "trait"
-it = "Tempesta di Frantumazioni"
+it = "Tempesta Distruttrice"
 status = "proposed"
 
 [[name]]
@@ -24543,7 +24543,7 @@ status = "proposed"
 [[name]]
 en = "Soul Barbs"
 kind = "trait"
-it = "Spine dell'Anima"
+it = "Schegge dell'Anima"
 status = "proposed"
 
 [[name]]
@@ -24573,7 +24573,7 @@ status = "proposed"
 [[name]]
 en = "Soul Twisting"
 kind = "trait"
-it = "Torsione dell'Anima"
+it = "Distorsione dell'Anima"
 status = "proposed"
 
 [[name]]
@@ -24585,7 +24585,7 @@ status = "proposed"
 [[name]]
 en = "Spawning Power"
 kind = "trait"
-it = "Potenza Generatrice"
+it = "Riti Sacrificali"
 status = "proposed"
 
 [[name]]
@@ -24681,7 +24681,7 @@ status = "proposed"
 [[name]]
 en = "Spiteful Spirit"
 kind = "trait"
-it = "Spirito Astioso"
+it = "Spirito Malevolo"
 status = "proposed"
 
 [[name]]
@@ -24921,7 +24921,7 @@ status = "proposed"
 [[name]]
 en = "Sympathetic Visage"
 kind = "trait"
-it = "Volto Empatico"
+it = "Aspetto Compassionevole"
 status = "proposed"
 
 [[name]]
@@ -25383,7 +25383,7 @@ status = "proposed"
 [[name]]
 en = "Wandering Mind"
 kind = "trait"
-it = "Mente Errante"
+it = "Mente Vagabonda"
 status = "proposed"
 
 [[name]]
