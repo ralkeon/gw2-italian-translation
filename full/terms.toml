@@ -8583,7 +8583,7 @@ context = "map name (world map, waypoints, LFG, achievements); a public instance
 [[term]]
 en = "Bjora Marches"
 kind = "place"
-it = "Marche di Bjora"
+it = "Frontiere di Bjora"
 status = "approved"
 context = "map name (world map, waypoints, LFG, achievements); a public instance adds '(Pubblica)'"
 
@@ -9115,7 +9115,7 @@ context = "map name (world map, waypoints, LFG, achievements); a public instance
 [[term]]
 en = "Secret Lair of the Snowmen"
 kind = "place"
-it = "Covo Segreto dei Pupazzi di Neve"
+it = "Tana Segreta dei Pupazzi di Neve"
 status = "approved"
 context = "map name (world map, waypoints, LFG, achievements); a public instance adds '(Pubblica)'"
 
@@ -9287,11 +9287,19 @@ status = "approved"
 context = "map name (world map, waypoints, LFG, achievements); a public instance adds '(Pubblica)'"
 
 [[term]]
+en = "Thunderhead Keep"
+kind = "place"
+it = "Fortezza del Tuono"
+status = "approved"
+note = "user's pick; GW1 official Italian (Fortezza del Tuono)"
+context = "the dwarven fortress in Thunderhead Peaks; Thunderhead Battery (Orr) is another place and stays 'Batteria di Thunderhead'"
+
+[[term]]
 en = "Thunderhead Peaks"
 kind = "place"
-it = "Picchi di Testatonante"
+it = "Picchi del Tuono"
 status = "approved"
-note = "user's pick"
+note = "user's pick; GW1 official Italian (Fortezza del Tuono)"
 context = "map name (world map, waypoints, LFG, achievements); a public instance adds '(Pubblica)'"
 
 [[term]]
@@ -11066,9 +11074,9 @@ context = "skin and item set word: 'Stately Helm' = 'Elmo Maestoso'; adjectives 
 [[term]]
 en = "Stone Summit"
 kind = "set"
-it = "della Vetta di Pietra"
+it = "della Cima di Pietra"
 status = "approved"
-context = "skin and item set word: 'Stone Summit Helm' = 'Elmo della Vetta di Pietra'; adjectives agree with the noun; order: noun, set word, stat prefix (TASTE rule 8)"
+context = "skin and item set word: 'Stone Summit Helm' = 'Elmo della Cima di Pietra'; adjectives agree with the noun; order: noun, set word, stat prefix (TASTE rule 8)"
 
 [[term]]
 en = "Storm"

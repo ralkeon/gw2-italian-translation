@@ -578,7 +578,7 @@ note = "term place"
 [[name]]
 en = "Bjora Marches"
 kind = "imported"
-it = "Marche di Bjora"
+it = "Frontiere di Bjora"
 status = "approved"
 note = "term place"
 
@@ -1665,7 +1665,7 @@ status = "proposed"
 [[name]]
 en = "Echovald Forest"
 kind = "imported"
-it = "Foresta di Echovald"
+it = "Bosco di Echovald"
 status = "proposed"
 
 [[name]]
@@ -1946,7 +1946,7 @@ status = "proposed"
 [[name]]
 en = "Far Shiverpeaks"
 kind = "imported"
-it = "Cimefredde Lontane"
+it = "Cimefredde Remote"
 status = "proposed"
 
 [[name]]
@@ -2085,7 +2085,7 @@ note = "term place"
 [[name]]
 en = "Fort Aspenwood"
 kind = "imported"
-it = "Forte Aspenwood"
+it = "Forte di Aspenwood"
 status = "proposed"
 
 [[name]]
@@ -3753,7 +3753,7 @@ status = "proposed"
 [[name]]
 en = "Ogden Stonehealer"
 kind = "imported"
-it = "Ogden Stonehealer"
+it = "Ogden Curapietra"
 status = "proposed"
 
 [[name]]
@@ -4395,7 +4395,7 @@ note = "term place"
 [[name]]
 en = "Secret Lair of the Snowmen"
 kind = "imported"
-it = "Covo Segreto dei Pupazzi di Neve"
+it = "Tana Segreta dei Pupazzi di Neve"
 status = "approved"
 note = "term place"
 
@@ -5192,7 +5192,7 @@ status = "proposed"
 [[name]]
 en = "The Echovald Forest"
 kind = "imported"
-it = "La Foresta di Echovald"
+it = "Il Bosco di Echovald"
 status = "proposed"
 
 [[name]]
@@ -5283,7 +5283,7 @@ status = "proposed"
 [[name]]
 en = "Thunderhead Peaks"
 kind = "imported"
-it = "Picchi di Testatonante"
+it = "Picchi del Tuono"
 status = "approved"
 note = "term place"
 
@@ -5422,7 +5422,7 @@ status = "proposed"
 [[name]]
 en = "Underworld"
 kind = "imported"
-it = "Oltretomba"
+it = "Inferi"
 status = "proposed"
 
 [[name]]
@@ -8199,7 +8199,7 @@ status = "proposed"
 [[name]]
 en = "Backbreaker"
 kind = "skill"
-it = "Spaccaschiena"
+it = "Rompivertebre"
 status = "proposed"
 
 [[name]]
@@ -8980,7 +8980,7 @@ status = "proposed"
 [[name]]
 en = "Chaos Storm"
 kind = "skill"
-it = "Tempesta del Caos"
+it = "Tempesta di Caos"
 status = "proposed"
 
 [[name]]
@@ -13005,7 +13005,7 @@ status = "proposed"
 [[name]]
 en = "Lava Font"
 kind = "skill"
-it = "Fonte di Lava"
+it = "Sorgente di Lava"
 status = "proposed"
 
 [[name]]
@@ -13174,7 +13174,7 @@ status = "proposed"
 [[name]]
 en = "Life Siphon"
 kind = "skill"
-it = "Prosciugamento Vitale"
+it = "Sifone Vitale"
 status = "proposed"
 
 [[name]]
@@ -15171,7 +15171,7 @@ status = "proposed"
 [[name]]
 en = "Rapid Fire"
 kind = "skill"
-it = "Fuoco a Ripetizione"
+it = "Fuoco Rapido"
 status = "proposed"
 
 [[name]]
@@ -16925,7 +16925,7 @@ status = "proposed"
 [[name]]
 en = "Spike Trap"
 kind = "skill"
-it = "Trappola a Spuntoni"
+it = "Trappola di Spine"
 status = "proposed"
 
 [[name]]
@@ -17202,7 +17202,7 @@ status = "proposed"
 [[name]]
 en = "Stone Summit Cannon"
 kind = "skill"
-it = "Cannone della Vetta di Pietra"
+it = "Cannone della Cima di Pietra"
 status = "proposed"
 
 [[name]]
