@@ -1,7 +1,10 @@
-# Italian Translation
+# Italian Translation: Guild Wars 2 in italiano
 
-Addon per [Nexus](https://raidcore.gg/Nexus) che traduce in italiano i testi di Guild Wars 2,
-attraverso l'addon [Text Translator](https://github.com/ideka/text-translator-public) di Ideka.
+**Traduzione italiana di Guild Wars 2 (GW2)**: un addon per [Nexus](https://raidcore.gg/Nexus) che
+mostra in italiano i testi del gioco (dialoghi, missioni, oggetti, abilità, interfaccia), attraverso
+l'addon [Text Translator](https://github.com/ideka/text-translator-public) di Ideka.
+
+**EN** — Guild Wars 2 (GW2) Italian translation addon for Nexus: it shows the game's texts in Italian.
 
 [![Supportami su Ko-fi](docs/kofi-button.svg)](https://ko-fi.com/P6V52AYPG7)
 
