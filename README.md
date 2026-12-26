@@ -26,7 +26,8 @@ a integrare bene la traduzione nel gioco, cosa a cui tenevo molto. Così, dopo p
 l'idea. A ottobre Nike mi ha parlato del suo progetto e mi ha fatto conoscere Text Translator di Ideka,
 che era davvero simile a quello che volevo realizzare: non un riquadro in overlay sulla finestra di
 gioco, ma i testi tradotti direttamente al posto di quelli originali. Ho deciso quindi di contribuire al
-suo progetto, Local Translator.
+suo progetto,
+[Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator).
 
 Allo stesso tempo, però, avevo anche altre idee, e l'uso dell'AI mi sembrava qualcosa da approfondire,
 anche per facilitare e accelerare il lavoro. Così ho scelto di dedicarmi a un progetto separato: avevo
@@ -180,7 +181,8 @@ not fully convince me: other addons with a similar idea already existed, and I c
 translation well into the game, which mattered a lot to me. So, before long, I put the idea aside. In
 October Nike told me about his project and introduced me to Ideka's Text Translator, which was really
 close to what I wanted to build: not an overlay box on top of the game window, but the translated texts
-directly in place of the original ones. So I decided to contribute to his project, Local Translator.
+directly in place of the original ones. So I decided to contribute to his project,
+[Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator).
 
 At the same time, though, I had other ideas too, and using AI seemed worth exploring further, also as a
 way to make the work easier and faster. That is why I chose to work on a separate project: I needed to
