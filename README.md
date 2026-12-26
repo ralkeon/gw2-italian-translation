@@ -1,10 +1,10 @@
 # Italian Translation: Guild Wars 2 in italiano
 
+*([English below](#italian-translation-guild-wars-2-in-italian))*
+
 **Traduzione italiana di Guild Wars 2 (GW2)**: un addon per [Nexus](https://raidcore.gg/Nexus) che
 mostra in italiano i testi del gioco (dialoghi, missioni, oggetti, abilità, interfaccia), attraverso
 l'addon [Text Translator](https://github.com/ideka/text-translator-public) di Ideka.
-
-**EN** — Guild Wars 2 (GW2) Italian translation addon for Nexus: it shows the game's texts in Italian.
 
 [![Supportami su Ko-fi](docs/kofi-button.svg)](https://ko-fi.com/P6V52AYPG7)
 
@@ -20,20 +20,29 @@ il senso, meno per godersi la storia. Volevo provare a fare qualcosa di più cur
 pagare qualcuno per farlo, richiedeva tempo, soldi e competenze che non ho. L'AI mi ha permesso di
 provarci lo stesso.
 
-È stato comunque un lavoro lungo e complesso. I primi esperimenti sono di maggio 2026, ma li ho messi
-da parte: esistevano già altri addon con un'idea simile e io non riuscivo a integrare bene la
-traduzione nel gioco, cosa a cui tenevo molto. A ottobre Nike mi ha fatto conoscere Text Translator di
-Ideka, e ho ripreso partecipando alla sua iniziativa, Local Translator.
+È stato comunque un lavoro lungo e complesso. Ho cominciato a fare delle prove di traduzione a maggio
+2026, ma non mi convincevano del tutto: esistevano già altri addon con un'idea simile e io non riuscivo
+a integrare bene la traduzione nel gioco, cosa a cui tenevo molto. Così, dopo poco, ho messo da parte
+l'idea. A ottobre Nike mi ha parlato del suo progetto e mi ha fatto conoscere Text Translator di Ideka,
+che era davvero simile a quello che volevo realizzare: non un riquadro in overlay sulla finestra di
+gioco, ma i testi tradotti direttamente al posto di quelli originali. Ho deciso quindi di contribuire al
+suo progetto, Local Translator.
 
-Dopo un paio di settimane ho continuato su un progetto separato. Avevo bisogno di provare spesso cose
-nuove, a volte ripartendo da capo, e non volevo che i miei test rovinassero il lavoro di Nike o lo
-costringessero a ricominciare. Avevamo anche due idee diverse, entrambe valide: lui non voleva una
-traduzione affidata solo all'AI e dava molto valore alla revisione a mano, con l'aiuto della community;
-io volevo esplorare sempre di più la strada dell'AI.
+Allo stesso tempo, però, avevo anche altre idee, e l'uso dell'AI mi sembrava qualcosa da approfondire,
+anche per facilitare e accelerare il lavoro. Così ho scelto di dedicarmi a un progetto separato: avevo
+bisogno di provare spesso cose nuove, a volte ripartendo da capo, e non volevo che i miei test
+rovinassero il lavoro di Nike o lo costringessero a ricominciare. I nostri progetti partono da due
+visioni differenti, entrambe valide, e mirano allo stesso risultato: lui non voleva una traduzione
+affidata solo all'AI e dava molto valore alla revisione a mano, con l'aiuto della community; io volevo
+esplorare sempre di più la strada dell'AI.
 
-Dopo un mese di lavoro sul sistema, il 18 novembre è partita la nuova traduzione, tra test, correzioni
-in corsa e continui aggiustamenti. A fine dicembre 2026 ha coperto i testi del gioco che riusciamo a
-leggere, e ora si aggiorna in automatico quando ne arrivano di nuovi.
+Dopo un mese di lavoro, di prove ed errori, ho cominciato a vedere i risultati che volevo e delle
+traduzioni degne di un prodotto finito. Il 18 novembre è partita finalmente la mia nuova traduzione, tra
+correzioni in corsa e continui aggiustamenti. A fine dicembre 2026 erano tradotti tutti i testi di gioco
+che abbiamo potuto leggere. Ora la traduzione si aggiorna in automatico, sia quando escono nuove
+versioni del gioco sia quando diventano leggibili altri testi.
+
+### Quindi è tutto perfetto e non ci saranno errori?
 
 Qualche errore ci sarà ancora, ma succede anche alle traduzioni ufficiali. Un esempio: in
 [un evento di Queensdale](https://wiki.guildwars2.com/wiki/Defend_the_beehives_from_hungry_bears)
@@ -41,45 +50,8 @@ bisogna difendere le arnie dagli orsi affamati, e quelli che riescono a mangiare
 diventano "Stuffed Bear", cioè orsi sazi. Ma "stuffed bear" in inglese è anche l'orsacchiotto, e così in
 tedesco e in spagnolo sono diventati orsi di peluche, e in francese orsi impagliati! C'era cascata
 anche questa traduzione, finché non me ne sono accorto giocando: ora sono "Orsi Sazi". Tradurre
-migliaia di frasi senza vederle nel gioco è difficile per chiunque, quindi se trovi un errore,
-segnalamelo!
-
-<details>
-<summary><b>EN</b> — Why I used AI (click to expand)</summary>
-
-Yes, this translation is made with artificial intelligence, and I would rather say so right away.
-
-I have a full-time job, eight hours a day during the week, and this project gets the free time that is
-left. There is no official Italian translation and, much as I would love one, I don't think it will
-come. The translations I had tried before starting were made with AI too, but to me at least they felt
-more like a machine translator such as Google Translate: useful to get the meaning, less so to enjoy
-the story. I wanted to try to make something more polished, but doing it by hand, or paying someone to
-do it, took time, money and skills I don't have. AI let me try anyway.
-
-It was still a long and complex job. My first experiments date back to May 2026, but I put them aside:
-other addons with a similar idea already existed, and I could not integrate the translation well into
-the game, which mattered a lot to me. In October Nike introduced me to Ideka's Text Translator, and I
-started again by taking part in his initiative, Local Translator.
-
-After a couple of weeks I carried on with a separate project. I needed to try new things often,
-sometimes starting over, and I did not want my tests to damage Nike's work or force him to start again.
-We also had two different ideas, both valid: he did not want a translation left to AI alone and cared a
-lot about reviewing by hand, with the community's help; I wanted to explore the AI road further and
-further.
-
-After a month of work on the system, the new translation started on 18 November, amid tests, fixes
-along the way and constant tuning. By the end of December 2026 it covered the game texts we are able to
-read, and it now updates automatically when new ones arrive.
-
-There will still be some mistakes, but that happens to official translations too. One example: in
-[an event in Queensdale](https://wiki.guildwars2.com/wiki/Defend_the_beehives_from_hungry_bears) you
-defend the beehives from hungry bears, and the ones that manage to eat enough honey become "Stuffed
-Bears", meaning full bears. But a "stuffed bear" is also a teddy bear, so in German and Spanish they
-became plush bears, and in French taxidermied ones! This translation fell for it too, until I noticed
-it while playing: now they are "Orsi Sazi" (full bears). Translating thousands of lines without seeing
-them in the game is hard for anyone, so if you find a mistake, please let me know!
-
-</details>
+centinaia di migliaia di testi senza vederli nel gioco è difficile per chiunque, quindi se trovi un
+errore, segnalamelo!
 
 > [!IMPORTANT]
 > **⚠️ CON GLI ALTRI GIOCATORI USA SEMPRE I NOMI IN INGLESE**
@@ -101,16 +73,7 @@ them in the game is hard for anyone, so if you find a mistake, please let me kno
 
 ## Disclaimer
 
-**EN** — Italian Translation is an unofficial, fan-made project. It is not affiliated with or
-endorsed by ArenaNet, NCSoft or Guild Wars 2. Guild Wars 2 and its texts belong to their owners.
-It runs as a Nexus addon on top of Text Translator and does not modify any game file. The
-translations are produced automatically by AI translation agents and may contain errors. Use at
-your own risk.
-
-*To ArenaNet:* if you see anything here that is a problem and should be removed or changed,
-please contact me (an issue on this repository is fine) and I will take care of it.
-
-**IT** — Italian Translation è un progetto amatoriale non ufficiale. Non è affiliato né approvato
+Italian Translation è un progetto amatoriale non ufficiale. Non è affiliato né approvato
 da ArenaNet, NCSoft o Guild Wars 2. Guild Wars 2 e i suoi testi appartengono ai rispettivi
 proprietari. Funziona come addon di Nexus sopra Text Translator e non modifica nessun file del
 gioco. Le traduzioni sono prodotte automaticamente da agenti di traduzione basati su intelligenza
@@ -187,8 +150,149 @@ Se l'addon ti piace e vuoi darmi una mano a tenerlo in piedi, puoi offrirmi un c
 - **Tutta la community di Local Translator**, che con generosità dedica tempo ed energie a portare
   Tyria nella nostra lingua.
 
-<details>
-<summary><b>EN</b> — Thanks (click to expand)</summary>
+## Licenza
+
+MIT, vedi [LICENSE](LICENSE).
+
+---
+
+# Italian Translation: Guild Wars 2 in Italian
+
+**Italian translation of Guild Wars 2 (GW2)**: an addon for [Nexus](https://raidcore.gg/Nexus) that
+shows the game's texts in Italian (dialogues, quests, items, skills, interface), through Ideka's
+[Text Translator](https://github.com/ideka/text-translator-public) addon.
+
+[![Support me on Ko-fi](docs/kofi-button.svg)](https://ko-fi.com/P6V52AYPG7)
+
+## Why I used AI
+
+Yes, this translation is made with artificial intelligence, and I would rather say so right away.
+
+I have a full-time job, eight hours a day during the week, and this project gets the free time that is
+left. There is no official Italian translation and, much as I would love one, I don't think it will
+come. The translations I had tried before starting were made with AI too, but to me at least they felt
+more like a machine translator such as Google Translate: useful to get the meaning, less so to enjoy
+the story. I wanted to try to make something more polished, but doing it by hand, or paying someone to
+do it, took time, money and skills I don't have. AI let me try anyway.
+
+It was still a long and complex job. I started running some translation tests in May 2026, but they did
+not fully convince me: other addons with a similar idea already existed, and I could not integrate the
+translation well into the game, which mattered a lot to me. So, before long, I put the idea aside. In
+October Nike told me about his project and introduced me to Ideka's Text Translator, which was really
+close to what I wanted to build: not an overlay box on top of the game window, but the translated texts
+directly in place of the original ones. So I decided to contribute to his project, Local Translator.
+
+At the same time, though, I had other ideas too, and using AI seemed worth exploring further, also as a
+way to make the work easier and faster. That is why I chose to work on a separate project: I needed to
+try new things often, sometimes starting over, and I did not want my tests to damage Nike's work or
+force him to start again. Our projects start from two different visions, both valid, and aim for the
+same result: he did not want a translation left to AI alone and cared a lot about reviewing by hand,
+with the community's help; I wanted to explore the AI road further and further.
+
+After a month of work, of trial and error, I began to see the results I wanted and translations worthy
+of a finished product. On 18 November my new translation finally started, with fixes along the way and
+constant tuning. By the end of December 2026 all the game texts we were able to read had been
+translated. The translation now updates automatically, both when new versions of the game come out and
+when more texts become readable.
+
+### So is everything perfect, with no mistakes?
+
+There will still be some mistakes, but that happens to official translations too. One example: in
+[an event in Queensdale](https://wiki.guildwars2.com/wiki/Defend_the_beehives_from_hungry_bears) you
+defend the beehives from hungry bears, and the ones that manage to eat enough honey become "Stuffed
+Bears", meaning full bears. But a "stuffed bear" is also a teddy bear, so in German and Spanish they
+became plush bears, and in French taxidermied ones! This translation fell for it too, until I noticed
+it while playing: now they are "Orsi Sazi" (full bears). Translating hundreds of thousands of texts
+without seeing them in the game is hard for anyone, so if you find a mistake, please let me know!
+
+> [!IMPORTANT]
+> **⚠️ WITH OTHER PLAYERS, ALWAYS USE THE ENGLISH NAMES**
+>
+> In chat, when asking for help, in discussions, in reports and when you search the wiki or guides,
+> **do not use the translated names**: most players, Italians included, only know the English ones, and
+> the wiki and guides are in English.
+>
+> **Assign a key to Show Translated Text in Nexus** (Text Translator): press it to see the original
+> English name on the fly, press it again to go back to Italian. This works for both variants (full and
+> hybrid); the addon keeps receiving translations in the meantime.
+
+> [!WARNING]
+> **Texts not updating?** If a text stays in English even after it has been translated, or if some
+> texts do not go back to English (or to Italian) when you press the Show Translated Text key, turn off
+> **Pause Refreshes**: Nexus → options of the **Text Translator** addon (by Ideka) → **Pause Refreshes**
+> checkbox. While refreshes are paused the game does not redraw the texts already on screen, so they do
+> not change until you open them again.
+
+## Disclaimer
+
+Italian Translation is an unofficial, fan-made project. It is not affiliated with or
+endorsed by ArenaNet, NCSoft or Guild Wars 2. Guild Wars 2 and its texts belong to their owners.
+It runs as a Nexus addon on top of Text Translator and does not modify any game file. The
+translations are produced automatically by AI translation agents and may contain errors. Use at
+your own risk.
+
+*To ArenaNet:* if you see anything here that is a problem and should be removed or changed,
+please contact me (an issue on this repository is fine) and I will take care of it.
+
+## Requirements
+
+- **Guild Wars 2** with the game language set to **English**: the texts are translated from English.
+- **[Nexus](https://raidcore.gg/Nexus)** by Raidcore, the addon manager.
+- **[Text Translator](https://github.com/ideka/text-translator-public)** by Ideka, which is not in the
+  Nexus addon library: download `text_translator.dll` from the latest
+  [release](https://github.com/ideka/text-translator-public/releases/latest) and copy it into
+  `Guild Wars 2/addons/`.
+
+No keys or accounts are needed.
+
+## Installation
+
+1. Install the requirements above and start the game at least once.
+2. Download `italian_translation.dll` from the latest
+   [release](https://github.com/ralkeon/gw2-italian-translation/releases/latest) and copy it into
+   `Guild Wars 2/addons/`.
+3. Start the game and, from the Nexus addons window, enable **Text Translator** and
+   **Italian Translation** (if they are not enabled already).
+
+On first start the addon installs its own module in Text Translator and selects it as the active
+module. After a few seconds the texts appear in Italian.
+
+If the texts stay in English:
+- restart the game once (or select **Italian Translation** among the Text Translator modules);
+- in the Text Translator options check that **Show Translated Text** is on and **Pause Refreshes** is
+  off: while refreshes are paused, new translations are applied only with a manual refresh. Turning off
+  Show Translated Text (also with the key assigned in Nexus) brings the game back to English, but the
+  addon keeps receiving translations in the background;
+- there may be a temporary problem with the service.
+
+## Full or hybrid translation
+
+You choose it in Nexus → options of **Italian Translation**:
+- **Full translation** (default): the names of skills, traits, specializations, places, factions, boons
+  and conditions are in Italian too (Phantasmal Berserker = Berserker Fantasma, Lion's Arch = Arco del
+  Leone, Might = Forza, Ash Legion = Legione delle Ceneri), with the official Guild Wars 1 translations
+  where they exist. New texts that are not ready yet in this version appear as in the hybrid translation
+  in the meantime;
+- **Hybrid translation**: these names stay in English, as most Italian players use them and as they
+  appear in guides and on the wiki.
+
+The choice takes effect immediately, without restarting the game.
+
+## Texts not translated yet
+
+When the game shows a text that has no translation yet, the addon reports it to the project's server,
+so it gets translated and the Italian arrives with a later sync.
+
+## Project status
+
+Italian Translation is a project I work on in my free time. I will try to keep it up to date and to fix
+the problems you report, but sometimes it will take a while before a reply or a new version: thank you
+for your patience!
+
+If you like the addon and want to help me keep it going, you can buy me a coffee on
+[Ko-fi](https://ko-fi.com/P6V52AYPG7).
+
+## Thanks
 
 - **Ideka**, author of [Text Translator](https://github.com/ideka/text-translator-public), the addon
   Italian Translation is built on: without it, the Italian texts could not appear in the game.
@@ -201,8 +305,6 @@ Se l'addon ti piace e vuoi darmi una mano a tenerlo in piedi, puoi offrirmi un c
 - **The whole Local Translator community**, who generously give their time and energy to bring Tyria
   into our language.
 
-</details>
+## License
 
-## Licenza
-
-MIT, vedi [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
