@@ -17,7 +17,7 @@ tempo libero che resta. Una traduzione ufficiale in italiano non c'è e, per qua
 credo che arriverà. Le traduzioni che avevo provato prima di cominciare erano fatte anch'esse con
 l'AI, ma almeno a me ricordavano più un traduttore automatico, tipo Google Translate: utili per capire
 il senso, meno per godersi la storia. Volevo provare a fare qualcosa di più curato, ma farlo a mano, o
-pagare qualcuno per farlo, richiedeva tempo, soldi e competenze che non ho. L'AI mi ha permesso di
+pagare qualcuno per farlo, richiedeva tempo, soldi e competenze da traduttore che non ho. L'AI mi ha permesso di
 provarci lo stesso.
 
 È stato comunque un lavoro lungo e complesso. Ho cominciato a fare delle prove di traduzione a maggio
@@ -174,7 +174,7 @@ left. There is no official Italian translation and, much as I would love one, I 
 come. The translations I had tried before starting were made with AI too, but to me at least they felt
 more like a machine translator such as Google Translate: useful to get the meaning, less so to enjoy
 the story. I wanted to try to make something more polished, but doing it by hand, or paying someone to
-do it, took time, money and skills I don't have. AI let me try anyway.
+do it, took time, money and translation skills I don't have. AI let me try anyway.
 
 It was still a long and complex job. I started running some translation tests in May 2026, but they did
 not fully convince me: other addons with a similar idea already existed, and I could not integrate the
