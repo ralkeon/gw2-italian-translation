@@ -52,7 +52,7 @@ diventano "Stuffed Bear", cioè orsi sazi. Ma "stuffed bear" in inglese è anche
 tedesco e in spagnolo sono diventati orsi di peluche, e in francese orsi impagliati! C'era cascata
 anche questa traduzione, finché non me ne sono accorto giocando: ora sono "Orsi Sazi". Tradurre
 centinaia di migliaia di testi senza vederli nel gioco è difficile per chiunque, quindi se trovi un
-errore, segnalamelo!
+errore, segnalamelo aprendo una [issue su GitHub](https://github.com/ralkeon/gw2-italian-translation/issues)!
 
 > [!IMPORTANT]
 > **⚠️ CON GLI ALTRI GIOCATORI USA SEMPRE I NOMI IN INGLESE**
@@ -205,7 +205,8 @@ defend the beehives from hungry bears, and the ones that manage to eat enough ho
 Bears", meaning full bears. But a "stuffed bear" is also a teddy bear, so in German and Spanish they
 became plush bears, and in French taxidermied ones! This translation fell for it too, until I noticed
 it while playing: now they are "Orsi Sazi" (full bears). Translating hundreds of thousands of texts
-without seeing them in the game is hard for anyone, so if you find a mistake, please let me know!
+without seeing them in the game is hard for anyone, so if you find a mistake,
+please let me know by opening a [GitHub issue](https://github.com/ralkeon/gw2-italian-translation/issues)!
 
 > [!IMPORTANT]
 > **⚠️ WITH OTHER PLAYERS, ALWAYS USE THE ENGLISH NAMES**
