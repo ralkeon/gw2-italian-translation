@@ -39,7 +39,8 @@ pub fn render(ui: &Ui) {
     ui.text_wrapped(
         "Completa: anche i nomi di abilità, tratti, specializzazioni, luoghi, boon e condition in \
          italiano (Berserker Fantasma, Arco del Leone, Forza), dove sono già pronti. Ibrida: quei \
-         nomi restano in inglese, come li dicono i giocatori italiani.",
+         nomi restano in inglese, come li usano di solito i giocatori italiani in chat, in vocale e su \
+         Discord.",
     );
     ui.text_disabled(format!("Testi tutti in italiano già pronti: {}", store::full_count()));
     ui.separator();
@@ -98,8 +99,9 @@ fn status(ui: &Ui) {
     } else {
         ui.text_colored(ORANGE, "Text Translator: in attesa");
         ui.text_wrapped(
-            "Serve l'addon Text Translator (libreria di Nexus), con il modulo Italian Translation scelto nelle \
-             sue impostazioni. Se l'hai appena installato, riavvia il gioco.",
+            "Serve l'addon Text Translator di Ideka (si scarica da GitHub, vedi la pagina dell'addon), con il \
+             modulo Italian Translation scelto nelle sue impostazioni. Se l'hai appena installato, riavvia il \
+             gioco.",
         );
     }
     let Ok(sync) = SHARED.sync.lock() else { return };
