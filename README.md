@@ -48,7 +48,7 @@ versioni del gioco sia quando diventano leggibili altri testi.
 Qualche errore ci sarà ancora, ma succede anche alle traduzioni ufficiali. Un esempio: in
 [un evento di Queensdale](https://wiki.guildwars2.com/wiki/Defend_the_beehives_from_hungry_bears)
 bisogna difendere le arnie dagli orsi affamati, e quelli che riescono a mangiare abbastanza miele
-diventano "Stuffed Bear", cioè orsi sazi. Ma "stuffed bear" in inglese è anche l'orsacchiotto, e così in
+diventano "Stuffed Bear", cioè orsi sazi. Ma "stuffed bear" in inglese è anche l'orsacchiotto di peluche, e così in
 tedesco e in spagnolo sono diventati orsi di peluche, e in francese orsi impagliati! C'era cascata
 anche questa traduzione, finché non me ne sono accorto giocando: ora sono "Orsi Sazi". Tradurre
 centinaia di migliaia di testi senza vederli nel gioco è difficile per chiunque, quindi se trovi un
