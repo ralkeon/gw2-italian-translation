@@ -1,4 +1,4 @@
-//! The addon's page in Nexus' options: the variant (hybrid or all-Italian) and the status (Text
+//! The addon's page in Nexus' options: the texts ready and the status (Text
 //! Translator, the project's server). There is no window of its own.
 
 use std::sync::atomic::Ordering;
@@ -24,7 +24,18 @@ pub fn render(ui: &Ui) {
         );
     }
 
-    // Applied at once.
+    if config::HYBRID_CHOICE {
+        variant(ui);
+    }
+    ui.text_disabled(format!("Testi tutti in italiano già pronti: {}", store::full_count()));
+    ui.separator();
+    status(ui);
+    ui.separator();
+    tips(ui);
+}
+
+/// The choice between the all-Italian and the hybrid translation (config::HYBRID_CHOICE), applied at once.
+fn variant(ui: &Ui) {
     let mut full = config::get().full_italian;
     let before = full;
     ui.radio_button("Traduzione completa", &mut full, true);
@@ -42,11 +53,6 @@ pub fn render(ui: &Ui) {
          nomi restano in inglese, come li usano di solito i giocatori italiani in chat, in vocale e su \
          Discord.",
     );
-    ui.text_disabled(format!("Testi tutti in italiano già pronti: {}", store::full_count()));
-    ui.separator();
-    status(ui);
-    ui.separator();
-    tips(ui);
 }
 
 /// Ko-fi's cup (from its own button), drawn inside ours.

@@ -12,6 +12,11 @@ use std::{
 
 use serde::{Deserialize, Serialize};
 
+/// Whether the player can choose the hybrid translation in the options. Off since 0.4.7: everyone gets
+/// the all-Italian one, whatever `full_italian` says in config.toml (the choice stays saved there). The
+/// hybrid rows still arrive and are shown where the all-Italian one is not ready.
+pub const HYBRID_CHOICE: bool = false;
+
 #[derive(Clone, Serialize, Deserialize)]
 #[serde(default)]
 pub struct Config {
@@ -21,8 +26,15 @@ pub struct Config {
     pub install: Install,
     /// "Traduzione completa" (the first choice of a new installation): the names the hybrid
     /// translation keeps in English (skills, traits, places, boons...) shown in Italian too, where
-    /// the global database has the all-Italian row. An existing config.toml keeps its choice.
+    /// the global database has the all-Italian row. Read through `Config::full` (HYBRID_CHOICE).
     pub full_italian: bool,
+}
+
+impl Config {
+    /// Whether the game shows the all-Italian translation.
+    pub fn full(&self) -> bool {
+        !HYBRID_CHOICE || self.full_italian
+    }
 }
 
 impl Default for Config {

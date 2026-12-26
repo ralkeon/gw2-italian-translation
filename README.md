@@ -62,8 +62,8 @@ errore, segnalamelo aprendo una [issue su GitHub](https://github.com/ralkeon/gw2
 > solo quelli inglesi, e wiki e guide sono in inglese.
 >
 > **Assegna in Nexus un tasto a Show Translated Text** (Text Translator): premilo per vedere al volo
-> il nome originale in inglese, ripremilo per tornare all'italiano. Vale per entrambe le varianti
-> (completa e ibrida); l'addon intanto continua a ricevere le traduzioni.
+> il nome originale in inglese, ripremilo per tornare all'italiano. L'addon intanto
+> continua a ricevere le traduzioni.
 
 > [!WARNING]
 > **Testi che non si aggiornano?** Se un testo resta in inglese anche dopo che è stato tradotto, o se
@@ -112,17 +112,17 @@ Se i testi restano in inglese:
   torna in inglese, ma l'addon continua a ricevere le traduzioni in background;
 - potrebbe esserci un problema temporaneo nel servizio.
 
-## Traduzione completa o ibrida
+## Nomi in italiano o in inglese
 
-Si sceglie in Nexus → opzioni di **Italian Translation**:
-- **Traduzione completa** (predefinita): sono in italiano anche i nomi di abilità, tratti,
-  specializzazioni, luoghi, fazioni, boon e condition (Berserker Fantasma, Arco del Leone, Forza,
-  Legione delle Ceneri), con le traduzioni ufficiali di Guild Wars 1 dove esistono. I testi nuovi,
-  non ancora pronti in questa versione, compaiono intanto come nella traduzione ibrida;
-- **Traduzione ibrida**: questi nomi restano in inglese, come li usa la maggior parte dei
-  giocatori italiani e come compaiono nelle guide e sulla wiki.
+Italian Translation traduce **tutto in italiano**, anche i nomi di abilità, tratti, specializzazioni,
+luoghi, fazioni, boon e condition (Berserker Fantasma, Arco del Leone, Forza, Legione delle Ceneri), con
+le traduzioni ufficiali di Guild Wars 1 dove esistono. Nei testi più nuovi qualche nome può restare in
+inglese per un po', finché la traduzione completa non è pronta.
 
-La scelta ha effetto subito, senza riavviare il gioco.
+**Preferisci una versione ibrida**, con i testi in italiano ma i boon e i nomi propri in inglese, come li
+usano molti giocatori? Ti consiglio
+[Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator) di Nike. Anche il suo è un
+modulo di Text Translator: si usa al posto di Italian Translation, scegliendolo tra i moduli.
 
 ## Testi non ancora tradotti
 
@@ -216,8 +216,8 @@ please let me know by opening a [GitHub issue](https://github.com/ralkeon/gw2-it
 > the wiki and guides are in English.
 >
 > **Assign a key to Show Translated Text in Nexus** (Text Translator): press it to see the original
-> English name on the fly, press it again to go back to Italian. This works for both variants (full and
-> hybrid); the addon keeps receiving translations in the meantime.
+> English name on the fly, press it again to go back to Italian. The addon keeps
+> receiving translations in the meantime.
 
 > [!WARNING]
 > **Texts not updating?** If a text stays in English even after it has been translated, or if some
@@ -268,18 +268,18 @@ If the texts stay in English:
   addon keeps receiving translations in the background;
 - there may be a temporary problem with the service.
 
-## Full or hybrid translation
+## Names in Italian or in English
 
-You choose it in Nexus → options of **Italian Translation**:
-- **Full translation** (default): the names of skills, traits, specializations, places, factions, boons
-  and conditions are in Italian too (Phantasmal Berserker = Berserker Fantasma, Lion's Arch = Arco del
-  Leone, Might = Forza, Ash Legion = Legione delle Ceneri), with the official Guild Wars 1 translations
-  where they exist. New texts that are not ready yet in this version appear as in the hybrid translation
-  in the meantime;
-- **Hybrid translation**: these names stay in English, as most Italian players use them and as they
-  appear in guides and on the wiki.
+Italian Translation puts **everything in Italian**, including the names of skills, traits,
+specializations, places, factions, boons and conditions (Phantasmal Berserker = Berserker Fantasma,
+Lion's Arch = Arco del Leone, Might = Forza, Ash Legion = Legione delle Ceneri), with the official Guild
+Wars 1 translations where they exist. In the newest texts some names may stay in English for a while,
+until the full translation is ready.
 
-The choice takes effect immediately, without restarting the game.
+**Would you rather have a hybrid version**, with Italian texts but boons and proper names in English, as
+many players use them? I recommend Nike's
+[Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator). It is a Text Translator
+module too: you use it instead of Italian Translation, by selecting it among the modules.
 
 ## Texts not translated yet
 

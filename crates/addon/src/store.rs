@@ -44,7 +44,7 @@ static TRANSLATIONS: Mutex<Option<HashMap<(u32, u64), String>>> = Mutex::new(Non
 /// one (the table `full`, from the global database).
 static FULL: Mutex<Option<HashMap<(u32, u64), String>>> = Mutex::new(None);
 
-/// The option "Traduzione completa" (config.full_italian): the game is answered from FULL first.
+/// The all-Italian translation is on (config::Config::full): the game is answered from FULL first.
 static FULL_MODE: AtomicBool = AtomicBool::new(false);
 
 /// The names that stay in English (gw2it_text::names), from the global database: a text that is
@@ -150,7 +150,7 @@ pub fn start(path: &Path) -> rusqlite::Result<()> {
             .collect::<rusqlite::Result<_>>()?
     };
     *FULL.lock().unwrap() = Some(full);
-    FULL_MODE.store(config::get().full_italian, Ordering::Relaxed);
+    FULL_MODE.store(config::get().full(), Ordering::Relaxed);
 
     let watch = Watch::new(&con)?;
 
