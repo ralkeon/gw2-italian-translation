@@ -59,7 +59,8 @@ CREATE TABLE IF NOT EXISTS lt_sync (
 
 /// Texts given to the model at once.
 const BATCH: usize = 20;
-const TEXT_MAX: usize = 4000;
+/// Of an answer: the longest texts of the game are diaries of about 7,000 characters.
+const TEXT_MAX: usize = 12_000;
 /// Unusable answers before a text keeps our Italian.
 const TRIES_MAX: i64 = 3;
 /// Texts given to the model in a night, by default.
