@@ -9,6 +9,8 @@
 *.db-shm
 *.db.tmp
 config.toml
+# Cargo's build settings, no personal data
+!/.cargo/config.toml
 contributor.json
 
 # GW1 official texts (ArenaNet) and the local tool that reads them

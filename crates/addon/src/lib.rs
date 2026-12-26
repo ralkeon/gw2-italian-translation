@@ -17,6 +17,7 @@ mod pipe;
 mod state;
 mod store;
 mod sync;
+mod want;
 
 use nexus::{
     AddonFlags, UpdateProvider,
@@ -72,7 +73,8 @@ fn load() {
         cache::start(tt_dir, &db);
     }
     pipe::start();
-    sync::start(db);
+    // Text Translator's seeds: without its folder the texts are asked for without them.
+    sync::start(db, tt_dir.unwrap_or_default().join("seeds.db"));
 
     register_render(RenderType::OptionsRender, render!(options::render)).revert_on_unload();
 

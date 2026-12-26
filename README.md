@@ -51,7 +51,8 @@ contattatemi (basta aprire una issue su questo repository) e me ne occuperò io.
 - **Guild Wars 2** con la lingua del gioco in **inglese**: i testi vengono tradotti partendo
   dall'inglese.
 - **[Nexus](https://raidcore.gg/Nexus)** di Raidcore, il caricatore di addon.
-- **[Text Translator](https://github.com/ideka/text-translator-public)** di Ideka, da installare con un clic dalla libreria degli addon di Nexus.
+- **[Text Translator](https://github.com/ideka/text-translator-public)** di Ideka, che non è nella libreria degli addon di Nexus: scarica
+  `text_translator.dll` dall'ultima [release](https://github.com/ideka/text-translator-public/releases/latest) e copiala in `Guild Wars 2/addons/`.
 
 Non servono chiavi né account.
 
@@ -92,6 +93,16 @@ di Nike: nasce proprio per la traduzione ibrida e viene rivista a mano di contin
 qualità dovrebbe essere migliore della nostra.
 
 La scelta ha effetto subito, senza riavviare il gioco.
+
+## Cosa invia l'addon
+
+Quando il gioco mostra un testo che non ha ancora una traduzione, l'addon lo segnala al server del
+progetto, così viene tradotto e l'italiano arriva con una sincronizzazione successiva. Invia solo:
+- il numero (ID) del testo nei file del gioco e un'impronta (hash) che ne identifica la versione;
+- per i testi che il gioco tiene cifrati, la chiave di quel testo, letta da Text Translator.
+
+Non invia il contenuto dei testi, la chat, il nome dell'account o dei personaggi. Come per ogni
+richiesta su internet, il server vede l'indirizzo IP.
 
 ## Stato del progetto
 

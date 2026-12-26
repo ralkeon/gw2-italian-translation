@@ -43,6 +43,7 @@ mod lt_sync;
 mod byhand;
 mod refs;
 mod sign;
+mod want;
 
 const SCHEMA: &str = include_str!("../schema.sql");
 /// The tables of the old jobs, kept in the databases.
@@ -79,6 +80,8 @@ struct App {
     /// --frozen: /sync serves the database as it is and writes nothing the addons send (2026-11-18:
     /// the agents retranslate everything into a new database; the old one stays as it was until then).
     frozen: bool,
+    /// The texts the players' games ask for (want.rs); None if its file cannot be opened.
+    requests: Option<Mutex<Connection>>,
 }
 
 /// How long the names read from the database are used before reading them again (someone may
@@ -100,6 +103,8 @@ const USAGE: &str = "usage: gw2it-server [--db gw2it.db] [--listen 127.0.0.1:879
        gw2it-server lt-sync [--db gw2it.db] --glossary <file or URL> [--ask-to <file> | --answers <file>] [--max-texts 2000] [--from-last] [--dry-run]
        gw2it-server gw2dat --dat Gw2.dat --seeds seeds.db --out gw2dat_en.db [--db gw2it.db] [--file map_it.db]
        gw2it-server seeds --out seeds.db
+       gw2it-server requests import --requests requests.db --seeds seeds.db
+       gw2it-server requests check --requests requests.db --seeds seeds.db --texts gw2dat_en.db --db gw2it.db --queue queue.txt
        gw2it-server full --names names_it.toml --terms terms.toml [--ask-to <file> | --answers <file>] [--max-texts 200] [--all] [--dry-run]";
 
 /// What the commands of the old machine-translation pipeline say now.
@@ -110,6 +115,24 @@ fn main() {
     if let Some(old) = args.first().filter(|a| ["consistency", "names", "review", "plurals", "import-glossary"].contains(&a.as_str())) {
         eprintln!("gw2it-server {old}: {REMOVED}");
         std::process::exit(2);
+    }
+    if args.first().is_some_and(|a| a == "requests") {
+        let what = args.get(1).filter(|a| ["import", "check"].contains(&a.as_str())).cloned();
+        let done = what.ok_or(USAGE.to_owned()).and_then(|what| {
+            let option = |name: &str| args.iter().skip_while(|a| *a != name).nth(1).cloned().unwrap_or_else(|| {
+                eprintln!("requests {what}: {name} missing\n{USAGE}");
+                std::process::exit(2);
+            });
+            want::command(&what, option, now_ms())
+        });
+        match done {
+            Ok(line) => println!("{line}"),
+            Err(e) => {
+                eprintln!("{e}");
+                std::process::exit(1);
+            }
+        }
+        return;
     }
     let repair = args.first().is_some_and(|a| a == "repair");
     let bulk = args.first().is_some_and(|a| a == "bulk");
@@ -280,7 +303,12 @@ fn main() {
     if frozen {
         eprintln!("gw2it-server: frozen, the rows and terms the addons send are not written, no /translate");
     }
-    let app = Arc::new(App { db: Mutex::new(con), secret, rate: Mutex::new(HashMap::new()), names: Mutex::new(None), frozen });
+    let file = std::path::Path::new(&db).with_file_name("requests.db");
+    let requests = want::open(&file.to_string_lossy())
+        .inspect_err(|e| eprintln!("cannot open {}: {e}; /want is off", file.display()))
+        .ok()
+        .map(Mutex::new);
+    let app = Arc::new(App { db: Mutex::new(con), secret, rate: Mutex::new(HashMap::new()), names: Mutex::new(None), frozen, requests });
     let workers: Vec<_> = (0..THREADS)
         .map(|_| {
             let (server, app) = (server.clone(), app.clone());
@@ -407,6 +435,7 @@ fn handle(app: &App, mut request: Request) {
     let result = match (&method, path.as_str()) {
         (Method::Post, "/register") => register(app, &mut request),
         (Method::Post, "/sync") => sync(app, &mut request),
+        (Method::Post, "/want") => want(app, &mut request),
         // The addons before 0.4.3 still ask: the answer they got from a server without translators.
         (Method::Post, "/translate") => Err(HttpError(503, "no translations on this server")),
         (Method::Get, "/") => Ok(json!({ "service": "gw2it-sync" })),
@@ -552,6 +581,21 @@ fn user(app: &App, request: &Request) -> Result<User, HttpError> {
         Some((_, true, _)) => Err(HttpError(403, "banned")),
         Some((name, false, level)) => Ok(User { token_hash, name, level }),
     }
+}
+
+/// POST /want {texts: [[id, hash, seed or null, again]...]} -> {new, seeds}: texts with no translation
+/// yet (want.rs). Taken also when frozen: nothing here goes into the translations.
+fn want(app: &App, request: &mut Request) -> Result<Value, HttpError> {
+    let User { token_hash, .. } = user(app, request)?;
+    limit(app, format!("want:{token_hash}"), RATE)?;
+    let requests = app.requests.as_ref().ok_or(HttpError(503, "no requests on this server"))?;
+    let input = body(request)?;
+    let texts = input["texts"].as_array().map(Vec::as_slice).ok_or(HttpError(400, "no texts"))?;
+    if texts.len() > want::MAX {
+        return Err(HttpError(413, "too many texts"));
+    }
+    let missing = want::missing(&app.db.lock().unwrap(), texts)?;
+    Ok(want::keep(&mut requests.lock().unwrap(), &missing, now_ms())?)
 }
 
 /// POST /sync {since, rows: [[id, hash, en, it, status]...], gsince, glossary, nsince, usince, fsince}

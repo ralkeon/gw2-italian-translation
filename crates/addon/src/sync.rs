@@ -1,6 +1,6 @@
 //! The project's translations database (crates/server on ifalna): every couple of minutes the
-//! translations made there by the agents come here. Read only: nothing is sent but where the last
-//! sync stopped.
+//! translations made there by the agents come here. What is sent: where the last sync stopped, and the
+//! IDs of the texts shown here that have no translation yet (want.rs).
 //!
 //! This thread has its own connection to strings.db. What it writes is seen by the store thread
 //! like any other outside change (store::Watch), which keeps it in memory and sends it to the game
@@ -31,6 +31,7 @@ use crate::{
     config, markup,
     state::SHARED,
     store::{self, now_ms},
+    want,
 };
 
 /// Requests in a row when there is a lot to exchange, e.g. the first sync of an installation.
@@ -52,11 +53,12 @@ static AGENT: LazyLock<Agent> = LazyLock::new(|| {
 
 static WORKER: Mutex<Option<(Sender<()>, JoinHandle<()>)>> = Mutex::new(None);
 
-pub fn start(db: PathBuf) {
+/// `seeds`: Text Translator's seeds.db (want.rs).
+pub fn start(db: PathBuf, seeds: PathBuf) {
     let (tx, rx) = mpsc::channel();
     let handle = thread::Builder::new()
         .name("gw2it-sync".into())
-        .spawn(move || run(&db, &rx))
+        .spawn(move || run(&db, &seeds, &rx))
         .expect("spawn sync thread");
     *WORKER.lock().unwrap() = Some((tx, handle));
 }
@@ -93,7 +95,7 @@ impl From<rusqlite::Error> for Error {
     }
 }
 
-fn run(db: &Path, stop: &Receiver<()>) {
+fn run(db: &Path, seeds: &Path, stop: &Receiver<()>) {
     let mut con = match open(db) {
         Ok(con) => con,
         Err(e) => {
@@ -115,7 +117,7 @@ fn run(db: &Path, stop: &Receiver<()>) {
             wait = INTERVAL;
             continue;
         }
-        match cycle(&mut con, &sync, stop) {
+        match cycle(&mut con, seeds, &sync, stop) {
             Ok(next) => {
                 failures = 0;
                 wait = next;
@@ -143,6 +145,7 @@ fn open(db: &Path) -> rusqlite::Result<Connection> {
     con.busy_timeout(Duration::from_secs(10))?;
     // The store thread created the tables; this one is ours.
     con.execute_batch("CREATE TABLE IF NOT EXISTS sync_state (k TEXT PRIMARY KEY, v INTEGER NOT NULL);")?;
+    con.execute_batch(want::SCHEMA)?;
     // Before cloud_strings the English of what was received was not kept: everything once more.
     con.execute_batch(
         "DELETE FROM sync_state WHERE k = 'seq'
@@ -237,12 +240,14 @@ struct Reply {
 struct RemoteFull(u32, String, String, #[allow(dead_code)] i64);
 
 /// One sync: a few requests while there is more to receive. Returns the wait before the next one.
-/// Nothing is sent but the marks: the translations are made on the server only.
-fn cycle(con: &mut Connection, sync: &config::Sync, stop: &Receiver<()>) -> Result<Duration, Error> {
+/// What is sent: the marks, and the IDs of the texts with no translation yet (want.rs). The translations
+/// are made on the server only.
+fn cycle(con: &mut Connection, seeds: &Path, sync: &config::Sync, stop: &Receiver<()>) -> Result<Duration, Error> {
     let server = sync.server();
     let token = if sync.token.is_empty() { register(server)? } else { sync.token.clone() };
     let mut next = INTERVAL;
     let mut received = 0;
+    let mut complete = false;
     for _ in 0..ROUNDS_MAX {
         let mut mark = Mark::load(con)?;
         // The glossary is no longer used here (the rows come made by the agents): its seq still
@@ -263,8 +268,13 @@ fn cycle(con: &mut Connection, sync: &config::Sync, stop: &Receiver<()>) -> Resu
         next = Duration::from_secs(reply.next_s.clamp(30, 3600));
         let stopping = matches!(stop.try_recv(), Err(TryRecvError::Disconnected));
         if stopping || (!reply.more && !reply.gmore && !reply.fmore) {
+            complete = !stopping;
             break;
         }
+    }
+    // Only once everything the server has is here: what is still missing is missing there too.
+    if complete && let Err(e) = ask(con, seeds, server, &token) {
+        log::warn!("sync: texts to translate not sent: {e}");
     }
     if received > 0 {
         log::info!("sync: {received} received");
@@ -274,6 +284,24 @@ fn cycle(con: &mut Connection, sync: &config::Sync, stop: &Receiver<()>) -> Resu
         s.status = "ok".into();
     }
     Ok(next)
+}
+
+/// Tells the server which texts the game showed here have no translation yet, a few hundred per sync.
+fn ask(con: &mut Connection, seeds: &Path, server: &str, token: &str) -> Result<(), Error> {
+    #[derive(Deserialize)]
+    struct Kept {
+        new: u64,
+        seeds: u64,
+    }
+    let wants = want::next(con, seeds)?;
+    if wants.is_empty() {
+        return Ok(());
+    }
+    let texts: Vec<Value> = wants.iter().map(want::Want::json).collect();
+    let kept: Kept = post(&format!("{server}/want"), Some(token), &json!({ "texts": texts }))?;
+    want::sent(con, &wants)?;
+    log::info!("sync: asked for {} texts with no translation ({} new to the server, {} seeds)", wants.len(), kept.new, kept.seeds);
+    Ok(())
 }
 
 fn register(server: &str) -> Result<String, Error> {
