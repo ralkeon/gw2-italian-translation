@@ -86,23 +86,12 @@ Si sceglie in Nexus → opzioni di **Italian Translation**:
 - **Traduzione ibrida**: questi nomi restano in inglese, come li usa la maggior parte dei
   giocatori italiani e come compaiono nelle guide e sulla wiki.
 
-**Nota:** l'obiettivo principale di questo addon è la traduzione completa, ed è lì che va quasi tutta la
-cura. La traduzione ibrida è seguita con meno attenzione e può contenere più errori. Se preferisci
-l'ibrida, ti consiglio [Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator)
-di Nike: nasce proprio per la traduzione ibrida e viene rivista a mano di continuo, quindi la sua
-qualità dovrebbe essere migliore della nostra.
-
 La scelta ha effetto subito, senza riavviare il gioco.
 
-## Cosa invia l'addon
+## Testi non ancora tradotti
 
 Quando il gioco mostra un testo che non ha ancora una traduzione, l'addon lo segnala al server del
-progetto, così viene tradotto e l'italiano arriva con una sincronizzazione successiva. Invia solo:
-- il numero (ID) del testo nei file del gioco e un'impronta (hash) che ne identifica la versione;
-- per i testi che il gioco tiene cifrati, la chiave di quel testo, letta da Text Translator.
-
-Non invia il contenuto dei testi, la chat, il nome dell'account o dei personaggi. Come per ogni
-richiesta su internet, il server vede l'indirizzo IP.
+progetto, così viene tradotto e l'italiano arriva con una sincronizzazione successiva.
 
 ## Stato del progetto
 
@@ -115,9 +104,10 @@ Se l'addon ti piace e vuoi darmi una mano a tenerlo in piedi, puoi offrirmi un c
 
 ## Ringraziamenti
 
-Un grazie di cuore a Nike e a tutta la community di
-[Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator) per il lavoro svolto
-e per il loro contributo: senza il loro aiuto questo progetto non sarebbe stato possibile.
+- [Text Translator](https://github.com/ideka/text-translator-public) di Ideka, l'addon su cui si basa Italian Translation.
+- Un grazie a Nike e a tutta la community di
+  [Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator) per il lavoro svolto e per il loro
+  contributo.
 
 ## Licenza
 
