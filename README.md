@@ -45,7 +45,7 @@ migliaia di frasi senza vederle nel gioco è difficile per chiunque, quindi se t
 segnalamelo!
 
 <details>
-<summary><b>EN</b> — Why I used AI</summary>
+<summary><b>EN</b> — Why I used AI (click to expand)</summary>
 
 Yes, this translation is made with artificial intelligence, and I would rather say so right away.
 
@@ -188,7 +188,7 @@ Se l'addon ti piace e vuoi darmi una mano a tenerlo in piedi, puoi offrirmi un c
   Tyria nella nostra lingua.
 
 <details>
-<summary><b>EN</b> — Thanks</summary>
+<summary><b>EN</b> — Thanks (click to expand)</summary>
 
 - **Ideka**, author of [Text Translator](https://github.com/ideka/text-translator-public), the addon
   Italian Translation is built on: without it, the Italian texts could not appear in the game.
