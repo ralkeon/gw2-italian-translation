@@ -1,0 +1,45 @@
+Italian Translation for Guild Wars 2
+Copyright (c) 2026 Ralkeon
+https://github.com/ralkeon/gw2-italian-translation
+
+
+1. THE ADDON (DLL, source code, module, server, documentation)
+
+All rights reserved. You may download it from the official releases of the
+repository above and use it for free, as it is. If your own project uses it,
+credit Ralkeon with a link to the repository and send your users to the official
+releases. You may not publish or distribute it, modified or not, without written
+permission from the author.
+
+
+2. THE TRANSLATIONS AND THE GLOSSARY
+
+Released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International license (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Credit "Italian Translation by Ralkeon" with a link to the repository above.
+
+Part of the glossary comes, with changes, from GW2 Nexus Local Translator by
+Nike (https://github.com/NikeGipple/gw2-nexus-local-translator), released under
+the same license: credit it too.
+
+This covers only the work of this project: the original texts of Guild Wars 2
+belong to ArenaNet.
+
+
+3. OTHER COMPONENTS AND EARLIER VERSIONS
+
+The third-party libraries inside the addon keep their own licenses: see
+THIRD-PARTY-LICENSES.txt. The source code published up to version 0.4.7 was
+released under the MIT License, and stays under it for those who received it
+that way.
+
+
+4. NO WARRANTY
+
+THE ADDON AND THE TRANSLATIONS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE
+EXTENT ALLOWED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THEM OR FROM THEIR USE.
