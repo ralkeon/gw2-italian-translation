@@ -144,6 +144,10 @@ Se l'addon ti piace e vuoi darmi una mano a tenerlo in piedi, puoi offrirmi un c
 
 ## Ringraziamenti
 
+- **Sotti**, che sempre mi supporta (o sopporta?)
+- **Betty**
+- **Gli amici** che mi accompagnano tra "cenette e necrologi"
+- **I miei bei "sunshine"**
 - **Ideka**, autore di [Text Translator](https://github.com/ideka/text-translator-public), l'addon su
   cui si basa Italian Translation: senza, i testi in italiano non potrebbero comparire nel gioco.
 - **Un ringraziamento speciale a Nike**, ideatore di
@@ -312,6 +316,10 @@ If you like the addon and want to help me keep it going, you can buy me a coffee
 
 ## Thanks
 
+- **Sotti**, who always supports me (or puts up with me?)
+- **Betty**
+- **The friends** who keep me company between "cosy dinners and obituaries"
+- **My lovely "sunshines"**
 - **Ideka**, author of [Text Translator](https://github.com/ideka/text-translator-public), the addon
   Italian Translation is built on: without it, the Italian texts could not appear in the game.
 - **A special thank you to Nike**, creator of
