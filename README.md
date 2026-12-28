@@ -6,6 +6,10 @@
 mostra in italiano i testi del gioco (dialoghi, missioni, oggetti, abilità, interfaccia), attraverso
 l'addon [Text Translator](https://github.com/ideka/text-translator-public) di Ideka.
 
+**Guarda com'è in gioco** (video di 11 minuti: creazione del personaggio, filmato iniziale e prima missione):
+
+<a href="https://youtu.be/4TZ0hGUKLI0"><img src="https://i.ytimg.com/vi/4TZ0hGUKLI0/maxresdefault.jpg" alt="Video: Guild Wars 2 in italiano" width="480"></a>
+
 [![Supportami su Ko-fi](docs/kofi-button.svg)](https://ko-fi.com/P6V52AYPG7)
 
 ## Perché ho usato l'AI
@@ -169,6 +173,10 @@ Dettagli in [LICENSE](LICENSE).
 **Italian translation of Guild Wars 2 (GW2)**: an addon for [Nexus](https://raidcore.gg/Nexus) that
 shows the game's texts in Italian (dialogues, quests, items, skills, interface), through Ideka's
 [Text Translator](https://github.com/ideka/text-translator-public) addon.
+
+**See it in game** (11-minute video, in Italian: character creation, opening cinematic and first mission):
+
+<a href="https://youtu.be/4TZ0hGUKLI0"><img src="https://i.ytimg.com/vi/4TZ0hGUKLI0/maxresdefault.jpg" alt="Video: Guild Wars 2 in Italian" width="480"></a>
 
 [![Support me on Ko-fi](docs/kofi-button.svg)](https://ko-fi.com/P6V52AYPG7)
 
