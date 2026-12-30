@@ -92,18 +92,25 @@ contattatemi (basta aprire una issue su questo repository) e me ne occuperò io.
 - **Guild Wars 2** con la lingua del gioco in **inglese**: i testi vengono tradotti partendo
   dall'inglese.
 - **[Nexus](https://raidcore.gg/Nexus)** di Raidcore, il gestore di addon.
-- **[Text Translator](https://github.com/ideka/text-translator-public)** di Ideka, che non è nella libreria degli addon di Nexus: scarica
-  `text_translator.dll` dall'ultima [release](https://github.com/ideka/text-translator-public/releases/latest) e copiala in `Guild Wars 2/addons/`.
+- **[Text Translator](https://github.com/ideka/text-translator-public)** di Ideka, l'addon su cui si basa questa traduzione.
+
+> **⚠️ Text Translator va scaricato a parte.** Senza, Italian Translation non funziona. Non si trova nella
+> libreria di Nexus e **non viene scaricato in automatico**, nemmeno se installi Italian Translation da Nexus:
+> prendi `text_translator.dll` dalla [pagina delle release su GitHub](https://github.com/ideka/text-translator-public/releases/latest).
 
 Non servono chiavi né account.
 
 ## Installazione
 
-1. Installa i requisiti qui sopra e avvia il gioco almeno una volta.
-2. Scarica `italian_translation.dll` dall'ultima [release](https://github.com/ralkeon/gw2-italian-translation/releases/latest)
+1. Installa Nexus.
+2. Scarica `text_translator.dll` dalla [pagina delle release di Text Translator](https://github.com/ideka/text-translator-public/releases/latest)
    e copiala in `Guild Wars 2/addons/`.
-3. Avvia il gioco e, dalla finestra degli addon di Nexus, attiva **Text Translator** e
-   **Italian Translation** (se non lo sono già).
+3. Installa Italian Translation in uno di questi due modi:
+   - **da Nexus:** avvia il gioco, apri la finestra degli addon di Nexus, cerca **Italian Translation** nella
+     libreria e installalo;
+   - **a mano:** scarica `italian_translation.dll` dalla [pagina delle release](https://github.com/ralkeon/gw2-italian-translation/releases/latest),
+     copiala in `Guild Wars 2/addons/` e avvia il gioco.
+4. Nella finestra degli addon di Nexus attiva **Text Translator** e **Italian Translation** (se non lo sono già).
 
 Al primo avvio l'addon installa da solo il suo modulo (con un [piccolo programma](#il-programma-di-supporto)) in Text Translator e lo sceglie come modulo
 attivo. Dopo qualche secondo i testi compaiono in italiano.
@@ -289,21 +296,25 @@ please contact me (an issue on this repository is fine) and I will take care of 
 
 - **Guild Wars 2** with the game language set to **English**: the texts are translated from English.
 - **[Nexus](https://raidcore.gg/Nexus)** by Raidcore, the addon manager.
-- **[Text Translator](https://github.com/ideka/text-translator-public)** by Ideka, which is not in the
-  Nexus addon library: download `text_translator.dll` from the latest
-  [release](https://github.com/ideka/text-translator-public/releases/latest) and copy it into
-  `Guild Wars 2/addons/`.
+- **[Text Translator](https://github.com/ideka/text-translator-public)** by Ideka, the addon this translation is built on.
+
+> **⚠️ Text Translator must be downloaded separately.** Italian Translation does not work without it. It is not
+> in the Nexus library and **it is not downloaded automatically**, not even if you install Italian Translation
+> from Nexus: get `text_translator.dll` from its [releases page on GitHub](https://github.com/ideka/text-translator-public/releases/latest).
 
 No keys or accounts are needed.
 
 ## Installation
 
-1. Install the requirements above and start the game at least once.
-2. Download `italian_translation.dll` from the latest
-   [release](https://github.com/ralkeon/gw2-italian-translation/releases/latest) and copy it into
-   `Guild Wars 2/addons/`.
-3. Start the game and, from the Nexus addons window, enable **Text Translator** and
-   **Italian Translation** (if they are not enabled already).
+1. Install Nexus.
+2. Download `text_translator.dll` from the [Text Translator releases page](https://github.com/ideka/text-translator-public/releases/latest)
+   and copy it into `Guild Wars 2/addons/`.
+3. Install Italian Translation in one of these two ways:
+   - **from Nexus:** start the game, open the Nexus addons window, look for **Italian Translation** in the library
+     and install it;
+   - **by hand:** download `italian_translation.dll` from the [releases page](https://github.com/ralkeon/gw2-italian-translation/releases/latest),
+     copy it into `Guild Wars 2/addons/` and start the game.
+4. In the Nexus addons window enable **Text Translator** and **Italian Translation** (if they are not enabled already).
 
 On first start the addon installs its own module (with a [small program](#the-helper-program)) in Text Translator and selects it as the active
 module. After a few seconds the texts appear in Italian.
