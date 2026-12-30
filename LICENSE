@@ -7,9 +7,19 @@ https://github.com/ralkeon/gw2-italian-translation
 
 All rights reserved. You may download it from the official releases of the
 repository above and use it for free, as it is. If your own project uses it,
-credit Ralkeon with a link to the repository and send your users to the official
-releases. You may not publish or distribute it, modified or not, without written
-permission from the author.
+credit Ralkeon with a link to the repository.
+
+Redistribution of the binaries: anyone may host, republish and redistribute the
+official binaries of the addon (the files attached to the official releases), of
+version 0.4.8 and later, on websites, in addon managers, libraries and
+collections, including raidcore.gg and Nexus, and deliver them to users through
+automatic installs and updates. No further permission is needed, provided that:
+- the binaries are not modified (packing them in an archive is allowed);
+- they are offered free of charge;
+- Ralkeon is credited, with a link to the repository above.
+
+Everything else needs written permission from the author: in particular,
+publishing or distributing the source code, or modified versions of the addon.
 
 
 2. THE TRANSLATIONS AND THE GLOSSARY

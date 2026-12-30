@@ -162,7 +162,9 @@ Se l'addon ti piace e vuoi darmi una mano a tenerlo in piedi, puoi offrirmi un c
 ## Licenza
 
 - **Addon (DLL e codice)**: tutti i diritti riservati. Puoi usarlo gratis così com'è, citando Ralkeon e
-  questa repository se lo usi in un tuo progetto; non puoi ripubblicarlo, nemmeno modificato.
+  questa repository se lo usi in un tuo progetto. Puoi anche ridistribuire la DLL ufficiale (dalla 0.4.8 in poi),
+  per esempio su un sito o in un gestore di addon: gratis, senza modificarla e citando Ralkeon con un link a questa
+  repository. Non puoi pubblicare il codice né versioni modificate.
 - **Traduzioni e glossario**: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it),
   citando "Italian Translation by Ralkeon" con un link a questa repository. Parte del glossario viene, con
   modifiche, da [GW2 Nexus Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator) di
@@ -334,7 +336,9 @@ If you like the addon and want to help me keep it going, you can buy me a coffee
 ## License
 
 - **Addon (DLL and code)**: all rights reserved. You can use it for free as it is, crediting Ralkeon and
-  this repository if you use it in a project of yours; you cannot publish it again, not even modified.
+  this repository if you use it in your own project. You can also redistribute the official DLL (version 0.4.8 and
+  later), for example on a website or in an addon manager: free of charge, unmodified, and crediting Ralkeon with a
+  link to this repository. You may not publish the source code or modified versions.
 - **Translations and glossary**: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/),
   crediting "Italian Translation by Ralkeon" with a link to this repository. Part of the glossary comes,
   with changes, from [GW2 Nexus Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator)
