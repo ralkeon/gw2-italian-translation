@@ -79,8 +79,8 @@ errore, segnalamelo aprendo una [issue su GitHub](https://github.com/ralkeon/gw2
 ## Disclaimer
 
 Italian Translation è un progetto amatoriale non ufficiale. Non è affiliato né approvato
-da ArenaNet, NCSoft o Guild Wars 2. Guild Wars 2 e i suoi testi appartengono ai rispettivi
-proprietari. Funziona come addon di Nexus sopra Text Translator e non modifica nessun file del
+da ArenaNet, NCSoft o Guild Wars 2. Guild Wars 2, i suoi testi e i nomi e loghi collegati sono
+marchi e proprietà dei rispettivi titolari. Funziona come addon di Nexus sopra Text Translator e non modifica nessun file del
 gioco. Le traduzioni sono prodotte automaticamente da agenti di traduzione basati su intelligenza
 artificiale e possono contenere errori. Usalo a tuo rischio.
 
@@ -105,7 +105,7 @@ Non servono chiavi né account.
 3. Avvia il gioco e, dalla finestra degli addon di Nexus, attiva **Text Translator** e
    **Italian Translation** (se non lo sono già).
 
-Al primo avvio l'addon installa da solo il suo modulo in Text Translator e lo sceglie come modulo
+Al primo avvio l'addon installa da solo il suo modulo (con un [piccolo programma](#il-programma-di-supporto)) in Text Translator e lo sceglie come modulo
 attivo. Dopo qualche secondo i testi compaiono in italiano.
 
 Se i testi restano in inglese:
@@ -128,10 +128,36 @@ usano molti giocatori? Ti consiglio
 [Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator) di Nike. Anche il suo è un
 modulo di Text Translator: si usa al posto di Italian Translation, scegliendolo tra i moduli.
 
-## Testi non ancora tradotti
+## Dati inviati e privacy
 
-Quando il gioco mostra un testo che non ha ancora una traduzione, l'addon lo segnala al server del
-progetto, così viene tradotto e l'italiano arriva con una sincronizzazione successiva.
+L'addon si collega a un server gestito dall'autore (Ralkeon) per scaricare le traduzioni. Quando il gioco
+mostra un testo che non ha ancora una traduzione, l'addon lo segnala in automatico al server, così viene
+tradotto e l'italiano arriva con una sincronizzazione successiva. **Il collegamento e le segnalazioni sono
+attivi dall'installazione**; si spengono quando vuoi.
+
+- **Cosa viene inviato:** per ogni testo senza traduzione, il suo numero identificativo, l'impronta (hash)
+  dell'originale inglese e, se c'è, il dato tecnico che Text Translator salva sul tuo PC per quel testo. Il testo
+  non viene inviato. A ogni collegamento, una chiave casuale assegnata a questa installazione
+  e il punto a cui sono arrivate le traduzioni scaricate.
+- **Cosa non viene inviato:** chat, dati dell'account o del personaggio, chiavi API.
+- **Quando:** poco dopo l'avvio del gioco e poi ogni pochi minuti, mentre giochi. Ogni testo si segnala una volta,
+  al massimo due se il dato tecnico arriva dopo.
+- **Chi li riceve e a cosa servono:** solo il server dell'autore, solo per fare le traduzioni nuove. Le
+  segnalazioni non vengono condivise con nessuno. Come ogni sito, il server vede l'indirizzo IP di chi si
+  collega; i registri degli accessi si cancellano dopo circa due settimane.
+- **Come si spegne:** Nexus → opzioni di **Italian Translation** → **Dati e connessione**.
+  - **Segnala i testi non ancora tradotti** spento: ricevi ancora le traduzioni, ma i testi nuovi che incontri
+    non vengono segnalati e possono restare più a lungo in inglese.
+  - **Scarica le traduzioni dal server del progetto** spento: l'addon non si collega più. Le traduzioni già
+    scaricate restano, ma non ne arrivano di nuove.
+
+L'addon controlla anche se c'è una nuova versione su GitHub, attraverso Nexus.
+
+## Il programma di supporto
+
+L'addon installa un piccolo programma, `gw2it_shim.exe`, in
+`Guild Wars 2/addons/text_translator/modules/italian_translation/`. Lo avvia Text Translator e serve solo a
+passare i testi tra Text Translator e Italian Translation, sul tuo PC: non si collega a internet.
 
 ## Stato del progetto
 
@@ -250,7 +276,8 @@ please let me know by opening a [GitHub issue](https://github.com/ralkeon/gw2-it
 ## Disclaimer
 
 Italian Translation is an unofficial, fan-made project. It is not affiliated with or
-endorsed by ArenaNet, NCSoft or Guild Wars 2. Guild Wars 2 and its texts belong to their owners.
+endorsed by ArenaNet, NCSoft or Guild Wars 2. Guild Wars 2, its texts and related names and logos are
+trademarks and property of their respective owners.
 It runs as a Nexus addon on top of Text Translator and does not modify any game file. The
 translations are produced automatically by AI translation agents and may contain errors. Use at
 your own risk.
@@ -278,7 +305,7 @@ No keys or accounts are needed.
 3. Start the game and, from the Nexus addons window, enable **Text Translator** and
    **Italian Translation** (if they are not enabled already).
 
-On first start the addon installs its own module in Text Translator and selects it as the active
+On first start the addon installs its own module (with a [small program](#the-helper-program)) in Text Translator and selects it as the active
 module. After a few seconds the texts appear in Italian.
 
 If the texts stay in English:
@@ -302,10 +329,36 @@ many players use them? I recommend Nike's
 [Local Translator](https://github.com/NikeGipple/gw2-nexus-local-translator). It is a Text Translator
 module too: you use it instead of Italian Translation, by selecting it among the modules.
 
-## Texts not translated yet
+## Data sent and privacy
 
-When the game shows a text that has no translation yet, the addon reports it to the project's server,
-so it gets translated and the Italian arrives with a later sync.
+The addon connects to a server run by the author (Ralkeon) to download the translations. When the game shows
+a text that has no translation yet, the addon automatically reports it to the server, so it gets translated
+and the Italian arrives with a later sync. **The connection and the reports are on by default**; you can turn
+them off at any time.
+
+- **What is sent:** for each text with no translation, its identifier, a fingerprint (hash) of the English
+  original and, when there is one, the technical data Text Translator stores on your PC for that text. The text
+  itself is not sent. With every connection, a random key given to this installation and how far the
+  downloaded translations have got.
+- **What is not sent:** chat, account or character details, API keys.
+- **When:** shortly after the game starts and then every few minutes while you play. Each text is reported once,
+  or twice at most if the technical data arrives later.
+- **Who receives it and why:** only the author's server, only to make new translations. The reports are not
+  shared with anyone. Like any website, the server sees the IP address of whoever connects; its access logs are
+  deleted after about two weeks.
+- **How to turn it off:** Nexus → options of **Italian Translation** → **Dati e connessione** (Data and connection).
+  - **Segnala i testi non ancora tradotti** (Report texts not translated yet) off: you still receive
+    translations, but the new texts you come across are not reported and may stay in English for longer.
+  - **Scarica le traduzioni dal server del progetto** (Download translations from the project's server) off: the
+    addon no longer connects. The translations already downloaded stay, but no new ones arrive.
+
+The addon also checks for new versions on GitHub, through Nexus.
+
+## The helper program
+
+The addon installs a small program, `gw2it_shim.exe`, in
+`Guild Wars 2/addons/text_translator/modules/italian_translation/`. Text Translator starts it, and all it does is
+pass the texts between Text Translator and Italian Translation on your PC: it does not connect to the internet.
 
 ## Project status
 
