@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guild Wars 2 in italiano: la traduzione italiana di GW2</title>
+<meta name="description" content="Traduzione italiana gratuita di Guild Wars 2: un addon per Nexus che mette in italiano dialoghi, missioni, oggetti, abilità e interfaccia. Video e installazione.">
+<link rel="canonical" href="https://ralkeon.github.io/gw2-italian-translation/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Guild Wars 2 in italiano">
+<meta property="og:description" content="Addon gratuito per Nexus che traduce in italiano dialoghi, missioni, oggetti, abilità e interfaccia di Guild Wars 2.">
+<meta property="og:url" content="https://ralkeon.github.io/gw2-italian-translation/">
+<meta property="og:image" content="https://ralkeon.github.io/gw2-italian-translation/anteprima-video.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Italian Translation",
+  "alternateName": "Guild Wars 2 in italiano",
+  "description": "Addon non ufficiale per Nexus che mostra in italiano i testi di Guild Wars 2.",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Windows",
+  "inLanguage": "it",
+  "url": "https://ralkeon.github.io/gw2-italian-translation/",
+  "downloadUrl": "https://github.com/ralkeon/gw2-italian-translation/releases/latest",
+  "author": { "@type": "Person", "name": "Ralkeon", "url": "https://github.com/ralkeon" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f1f5f5; --panel: #ffffff; --ink: #14272c; --soft: #4b6066;
+  --line: #cbd8da; --accent: #0b5d66; --on-accent: #ffffff;
+  --warn-bg: #fbeed3; --warn-ink: #4a3203;
+  --display: "Palatino Linotype", Palatino, "Iowan Old Style", "Book Antiqua", Georgia, serif;
+  --body: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1c20; --panel: #17282d; --ink: #e6eff0; --soft: #a3b8bc;
+    --line: #2d444a; --accent: #7fd0d6; --on-accent: #0c1f23;
+    --warn-bg: #3a2e14; --warn-ink: #f6e2b5;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.65 var(--body); }
+.wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--accent); text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+h1, h2 { font-family: var(--display); font-weight: 700; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 7vw, 4.25rem); margin: 0 0 1rem; letter-spacing: -.015em; }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.1rem); margin: 0 0 1rem; }
+h3 { font-size: 1.1rem; margin: 1.75rem 0 .35rem; }
+p { margin: 0 0 1rem; }
+code { font-family: Consolas, "Cascadia Mono", monospace; font-size: .92em; overflow-wrap: anywhere; }
+
+.hero { padding: 4rem 0 3rem; display: grid; gap: 2.5rem; align-items: center; }
+.lead { font-size: 1.2rem; color: var(--soft); max-width: 34rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 1rem; }
+.btn { display: inline-block; padding: .75rem 1.25rem; border: 2px solid var(--accent); border-radius: 6px;
+  font: 600 1rem/1.3 var(--body); text-decoration: none; color: var(--accent); background: transparent; cursor: pointer; }
+.btn.main { background: var(--accent); color: var(--on-accent); }
+.btn:hover { text-decoration: underline; }
+.small { font-size: .95rem; color: var(--soft); }
+.video { display: block; text-decoration: none; color: var(--ink); }
+.video img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.video span { display: block; margin-top: .6rem; font-size: .95rem; text-decoration: underline; }
+
+section { padding: 2.75rem 0; border-top: 1px solid var(--line); }
+.text { max-width: 44rem; }
+
+.demo { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 1.25rem 1.5rem; margin-top: 1.5rem; }
+.demo-head { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; justify-content: space-between; }
+.demo-head p { margin: 0; }
+.names { list-style: none; margin: 1rem 0 0; padding: 0; }
+.names li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem;
+  padding: .6rem 0; border-top: 1px solid var(--line); }
+.names strong { font: 700 1.3rem/1.4 var(--display); }
+.names span { color: var(--soft); font-size: .95rem; align-self: center; }
+
+.note { background: var(--warn-bg); color: var(--warn-ink); border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+.note a { color: inherit; }
+.note p:last-child { margin: 0; }
+ol.steps { padding-left: 1.4rem; margin: 0; }
+ol.steps > li { padding-left: .4rem; margin-bottom: 1rem; }
+ol.steps > li::marker { font: 700 1.15rem var(--display); color: var(--accent); }
+ul.plain { padding-left: 1.2rem; margin: 0 0 1rem; }
+ul.plain li { margin-bottom: .4rem; }
+footer { border-top: 1px solid var(--line); padding: 2rem 0 3rem; font-size: .95rem; color: var(--soft); }
+footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; margin-bottom: 1.25rem; }
+
+@media (min-width: 56rem) { .hero { grid-template-columns: 1fr 1fr; padding: 5rem 0 4rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <div>
+      <h1>Guild Wars&nbsp;2 in&nbsp;italiano</h1>
+      <p class="lead">Un addon gratuito che mostra in italiano dialoghi, missioni, oggetti, abilità e
+        interfaccia, direttamente nel gioco al posto dei testi inglesi.</p>
+      <div class="actions">
+        <a class="btn main" href="#installazione">Come si installa</a>
+        <a class="btn" href="https://github.com/ralkeon/gw2-italian-translation">Pagina su GitHub</a>
+      </div>
+      <p class="small">Progetto amatoriale non ufficiale, tradotto con l'intelligenza artificiale.</p>
+    </div>
+    <a class="video" href="https://youtu.be/4TZ0hGUKLI0">
+      <img src="anteprima-video.jpg" width="1280" height="720" alt="Anteprima del video: Guild Wars 2 giocato in italiano">
+      <span>Guarda il video su YouTube: 11 minuti di gioco, dalla creazione del personaggio alla prima missione</span>
+    </a>
+  </header>
+
+  <section id="traduzione">
+    <div class="text">
+      <h2>La traduzione italiana di Guild&nbsp;Wars&nbsp;2</h2>
+      <p>Guild Wars 2 non ha una traduzione italiana ufficiale. Questo addon, che in Nexus si chiama
+        <strong>Italian Translation</strong>, traduce tutto in italiano: anche i nomi di abilità, tratti,
+        specializzazioni, luoghi e fazioni, con le traduzioni ufficiali di Guild Wars 1 dove esistono.</p>
+      <p>A fine dicembre 2026 erano tradotti tutti i testi di gioco che abbiamo potuto leggere. Quando ne
+        compaiono di nuovi, vengono tradotti e arrivano da soli con la sincronizzazione.</p>
+    </div>
+    <div class="demo">
+      <div class="demo-head">
+        <p>Con un tasto torni all'inglese quando vuoi. Prova qui:</p>
+        <button class="btn" id="toggle" type="button">Mostra in inglese</button>
+      </div>
+      <ul class="names" id="names" aria-live="polite">
+        <li><strong data-en="Lion's Arch">Arco del Leone</strong><span>città</span></li>
+        <li><strong data-en="Phantasmal Berserker">Berserker Fantasma</strong><span>abilità</span></li>
+        <li><strong data-en="Ash Legion">Legione delle Ceneri</strong><span>fazione</span></li>
+        <li><strong data-en="Might">Forza</strong><span>boon</span></li>
+      </ul>
+    </div>
+    <div class="note text">
+      <p><strong>Con gli altri giocatori usa i nomi in inglese.</strong> In chat, sulle wiki e nelle guide quasi
+        tutti conoscono solo quelli. In Nexus assegna un tasto a <strong>Show Translated Text</strong>: lo premi e
+        vedi il nome originale, lo ripremi e torni all'italiano.</p>
+    </div>
+  </section>
+
+  <section id="installazione">
+    <div class="text">
+      <h2>Come mettere Guild&nbsp;Wars&nbsp;2 in&nbsp;italiano</h2>
+      <p>Non servono chiavi né account. La lingua del gioco deve essere impostata su <strong>inglese</strong>, perché
+        i testi vengono tradotti da lì.</p>
+      <ol class="steps">
+        <li>Installa <a href="https://raidcore.gg/Nexus">Nexus</a>, il gestore di addon di Raidcore.</li>
+        <li>Scarica
+          <a href="https://github.com/ideka/text-translator-public/releases/latest"><code>text_translator.dll</code></a>
+          di Ideka e copialo nella cartella <code>Guild Wars 2/addons/</code>.</li>
+        <li>Avvia il gioco, apri la finestra degli addon di Nexus, cerca <strong>Italian Translation</strong> nella
+          libreria e installalo. In alternativa scarica
+          <a href="https://github.com/ralkeon/gw2-italian-translation/releases/latest"><code>italian_translation.dll</code></a>
+          e copialo nella stessa cartella.</li>
+        <li>Nella finestra degli addon attiva <strong>Text Translator</strong> e <strong>Italian Translation</strong>.
+          Dopo qualche secondo i testi compaiono in italiano.</li>
+      </ol>
+      <div class="note">
+        <p><strong>Non saltare il passo 2.</strong> Text Translator non è nella libreria di Nexus e non viene
+          scaricato in automatico: senza, la traduzione non funziona.</p>
+      </div>
+      <h3>Se i testi restano in inglese</h3>
+      <ul class="plain">
+        <li>Riavvia il gioco una volta.</li>
+        <li>Nelle opzioni di Text Translator controlla che <strong>Show Translated Text</strong> sia attivo e
+          <strong>Pause Refreshes</strong> spento.</li>
+        <li>Controlla che tra i moduli di Text Translator sia scelto <strong>Italian Translation</strong>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="domande">
+    <div class="text">
+      <h2>Domande frequenti</h2>
+      <h3>È gratis?</h3>
+      <p>Sì, l'addon è gratuito.</p>
+      <h3>È una traduzione ufficiale?</h3>
+      <p>No. È un progetto personale, non affiliato né approvato da ArenaNet o NCSoft.</p>
+      <h3>Modifica i file del gioco?</h3>
+      <p>No. Funziona come addon di Nexus, sopra Text Translator, e non modifica nessun file del gioco.</p>
+      <h3>Perché è fatta con l'intelligenza artificiale?</h3>
+      <p>Perché ci lavoro da solo, nel tempo libero, e i testi sono centinaia di migliaia
+        (<a href="https://github.com/ralkeon/gw2-italian-translation#perché-ho-usato-lai">la storia completa
+        dell'addon è su GitHub</a>). Qualche errore ci sarà ancora: se ne trovi uno,
+        <a href="https://github.com/ralkeon/gw2-italian-translation/issues">segnalamelo su GitHub</a>.</p>
+      <h3>Quali dati invia?</h3>
+      <p>L'addon scarica le traduzioni da un mio server e segnala i testi non ancora tradotti, con un numero
+        identificativo e dati tecnici. Non invia chat, dati dell'account o del personaggio, né chiavi API. Collegamento e
+        segnalazioni sono attivi dall'installazione e si spengono dalle opzioni. I dettagli sono in
+        <a href="https://github.com/ralkeon/gw2-italian-translation#dati-inviati-e-privacy">Dati inviati e privacy</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Collegamenti">
+      <a href="https://github.com/ralkeon/gw2-italian-translation">GitHub</a>
+      <a href="https://raidcore.gg/gw2/addons/italian-translation">Raidcore</a>
+      <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3864832232">Guida su Steam</a>
+      <a href="https://youtu.be/4TZ0hGUKLI0">Video</a>
+      <a href="https://ko-fi.com/P6V52AYPG7">Offrimi un caffè</a>
+    </nav>
+    <p>Italian Translation, di Ralkeon. Progetto amatoriale non ufficiale, non affiliato né approvato da ArenaNet,
+      NCSoft o Guild Wars 2. Guild Wars 2, i suoi testi e i nomi e loghi collegati sono marchi e proprietà dei
+      rispettivi titolari.</p>
+  </div>
+</footer>
+
+<script>
+const button = document.getElementById('toggle');
+const names = document.querySelectorAll('#names strong');
+let english = false;
+names.forEach(n => { n.dataset.it = n.textContent; });
+button.addEventListener('click', () => {
+  english = !english;
+  names.forEach(n => {
+    n.textContent = english ? n.dataset.en : n.dataset.it;
+    n.lang = english ? 'en' : 'it';
+  });
+  button.textContent = english ? 'Torna in italiano' : 'Mostra in inglese';
+});
+</script>
+</body>
+</html>
